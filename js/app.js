@@ -73,7 +73,7 @@ function _setupDots() {
   const select = document.getElementById('lesson-select');
   if (!select) return;
   select.innerHTML = getAllLessons().map(l =>
-    `<option value="${l.id}">Lesson ${l.id} (p.${l.page})</option>`
+    `<option value="${l.id}">Lesson ${l.id}</option>`
   ).join('');
   select.addEventListener('change', e => {
     _navigateTo(parseInt(e.target.value, 10));

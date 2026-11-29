@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "title": "Lesson 1 (പാഠം 1): പ & റ — പറ",
+    "title": "Lesson 1: പ & റ — പറ",
     "subtitle": "Your first two consonants and first word",
     "page": 1,
     "letters_introduced": [
@@ -10,12 +10,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "The 1981 Kerala Reader starts not with the alphabet in order, but with two simple consonants you can immediately combine into a real word: പ (pa) and റ (rra). Every consonant carries an inherent short 'a' sound."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters in this lesson"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -26,7 +22,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Word from Page 1"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -38,7 +34,7 @@
   },
   {
     "id": 2,
-    "title": "Lesson 2 (പാഠം 2): ന — പന",
+    "title": "Lesson 2: ന — പന",
     "subtitle": "Adding 'na' to build a new word",
     "page": 2,
     "letters_introduced": [
@@ -46,12 +42,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 2 introduces ന (na), a soft dental 'n'. Combining പ (pa) + ന (na) gives പന (pana), the palmyra palm tree pictured in the textbook."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter grid (Page 2)"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -63,7 +55,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 2"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -76,7 +68,7 @@
   },
   {
     "id": 3,
-    "title": "Lesson 3 (പാഠം 3): ത — തറ",
+    "title": "Lesson 3: ത — തറ",
     "subtitle": "Adding 'tha' and reading four words",
     "page": 3,
     "letters_introduced": [
@@ -84,12 +76,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 3 introduces ത (tha) — a soft dental 't' pronounced with your tongue against the back of your upper teeth. With just four letters, you can already read four everyday Malayalam words!"
-      },
-      {
         "type": "section_heading",
-        "text": "Letter grid (Page 3)"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -102,7 +90,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 3"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -117,7 +105,7 @@
   },
   {
     "id": 4,
-    "title": "Lesson 4 (പാഠം 4): ല — തല",
+    "title": "Lesson 4: ല — തല",
     "subtitle": "Adding 'la'",
     "page": 4,
     "letters_introduced": [
@@ -125,12 +113,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 4 introduces ല (la), a clear 'l' sound like in 'love'. Combined with ത (tha), it forms തല (thala — head), and with പ (pa), it forms പല (pala — many)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter grid (Page 4)"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -144,7 +128,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 4"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -159,7 +143,7 @@
   },
   {
     "id": 5,
-    "title": "Lesson 5 (പാഠം 5): വ — വല",
+    "title": "Lesson 5: വ — വല",
     "subtitle": "Adding 'va' and reading 3-letter words",
     "page": 5,
     "letters_introduced": [
@@ -167,12 +151,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 5 introduces വ (va) — notice how its left loop resembles പ (pa), but with an extra curl! You now know 6 letters and can read 3-letter words like പറവ (parava — bird)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter grid (Page 5)"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -187,7 +167,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 5"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -203,7 +183,7 @@
   },
   {
     "id": 6,
-    "title": "Lesson 6 (പാഠം 6): മ — മല",
+    "title": "Lesson 6: മ — മല",
     "subtitle": "Adding 'ma'",
     "page": 7,
     "letters_introduced": [
@@ -211,12 +191,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 7 introduces മ (ma), pronounced like 'm' in mother. Combined with ല (la) it gives മല (mala — mountain)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters in this lesson"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -227,7 +203,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 7"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -244,18 +220,14 @@
   },
   {
     "id": 7,
-    "title": "Lesson 7 (പാഠം 7): ാ (aa vowel sign) — മാല, പാത",
+    "title": "Lesson 7: ാ (aa vowel sign) — മാല, പാത",
     "subtitle": "Your first vowel sign (diacritic)",
     "page": 8,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 8 introduces your first diacritic: ാ (dheergam), the long 'aa' vowel sign. Placed after any consonant, it stretches its short 'a' into a long 'aa': മ (ma) + ാ = മാ (maa)."
-      },
-      {
         "type": "section_heading",
-        "text": "Diacritic introduced"
+        "text": "Diacritic"
       },
       {
         "type": "diacritic_grid",
@@ -265,7 +237,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Short vs. Long 'aa' words"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -280,7 +252,7 @@
   },
   {
     "id": 8,
-    "title": "Lesson 8 (പാഠം 8): ര — താമര",
+    "title": "Lesson 8: ര — താമര",
     "subtitle": "The soft flap 'ra'",
     "page": 9,
     "letters_introduced": [
@@ -288,12 +260,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 9 introduces ര (ra), a quick, soft tongue-tap 'r' (lighter than the rolled റ). Together with താ and മ, it forms താമര (thaamara — lotus)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters in this lesson"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -305,7 +273,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 9"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -319,18 +287,14 @@
   },
   {
     "id": 9,
-    "title": "Lesson 9 (പാഠം 9): ം (anusvara) — മരം, പാലം",
+    "title": "Lesson 9: ം (anusvara) — മരം, പാലം",
     "subtitle": "Adding the nasal 'm' ending",
     "page": 10,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 10–11 introduce ം (anusvara), a circle placed after a letter to add an '-m' ending. Thousands of Malayalam nouns end in -ം, like മരം (maram — tree) and പാലം (paalam — bridge)."
-      },
-      {
         "type": "section_heading",
-        "text": "Diacritic introduced"
+        "text": "Diacritic"
       },
       {
         "type": "diacritic_grid",
@@ -340,7 +304,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 10–11"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -359,7 +323,7 @@
   },
   {
     "id": 10,
-    "title": "Lesson 10 (പാഠം 10): അ & ആ — അരം, ആന",
+    "title": "Lesson 10: അ & ആ — അരം, ആന",
     "subtitle": "Independent vowels 'a' and 'aa'",
     "page": 12,
     "letters_introduced": [
@@ -368,12 +332,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 12–13 introduce the standalone vowels അ (a) and ആ (aa). Use these independent forms when a word begins with a vowel sound, such as അരം (aram) or ആന (aana — elephant)."
-      },
-      {
         "type": "section_heading",
-        "text": "Vowels introduced"
+        "text": "Vowels"
       },
       {
         "type": "letter_grid",
@@ -384,7 +344,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 12–13"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -411,7 +371,7 @@
   },
   {
     "id": 11,
-    "title": "Lesson 11 (പാഠം 11): ണ — അരണ",
+    "title": "Lesson 11: ണ — അരണ",
     "subtitle": "Retroflex 'Na'",
     "page": 16,
     "letters_introduced": [
@@ -419,12 +379,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 16 introduces ണ (Na), a retroflex 'n' pronounced with the tip of your tongue curled back against the roof of your mouth."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter introduced"
+        "text": "Letter"
       },
       {
         "type": "letter_grid",
@@ -434,7 +390,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 16"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -461,17 +417,13 @@
   },
   {
     "id": 12,
-    "title": "Lesson 12 (പാഠം 12): ഇ & ി — ഇല, മണി",
+    "title": "Lesson 12: ഇ & ി — ഇല, മണി",
     "subtitle": "Short 'i' vowel and its sign",
     "page": 17,
     "letters_introduced": [
       "ഇ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 17–18 pair the standalone vowel ഇ (i) with its consonant sign ി (-i). When ി attaches to a consonant like ണ, ണ + ി = ണി (Ni), as in മണി (maNi — bell)."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -490,7 +442,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 17–18"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -522,17 +474,13 @@
   },
   {
     "id": 13,
-    "title": "Lesson 13 (പാഠം 13): ഈ & ീ — പീലി, വീണ",
+    "title": "Lesson 13: ഈ & ീ — പീലി, വീണ",
     "subtitle": "Long 'ii' vowel and its sign",
     "page": 19,
     "letters_introduced": [
       "ഈ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 19–20 introduce long ഈ (ii) and its vowel sign ീ (-ii), which has a small loop on top compared to short ി."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -551,7 +499,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 19–20"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -578,7 +526,7 @@
   },
   {
     "id": 14,
-    "title": "Lesson 14 (പാഠം 14): ള — തവള",
+    "title": "Lesson 14: ള — തവള",
     "subtitle": "Retroflex 'La'",
     "page": 21,
     "letters_introduced": [
@@ -586,12 +534,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 21 introduces ള (La), a retroflex 'l' made with your tongue curled back. Compare minimal pairs like തല (head) vs. തള (anklet), and വല (net) vs. വള (bangle)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter introduced"
+        "text": "Letter"
       },
       {
         "type": "letter_grid",
@@ -601,7 +545,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 21"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -628,17 +572,13 @@
   },
   {
     "id": 15,
-    "title": "Lesson 15 (പാഠം 15): ഉ & ു — ഉറി, പുലി",
+    "title": "Lesson 15: ഉ & ു — ഉറി, പുലി",
     "subtitle": "Short 'u' vowel and its sign",
     "page": 22,
     "letters_introduced": [
       "ഉ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 22–23 introduce short ഉ (u) and its subscript vowel sign ു (-u), as in പുലി (puli — leopard)."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -657,7 +597,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 22–23"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -687,17 +627,13 @@
   },
   {
     "id": 16,
-    "title": "Lesson 16 (പാഠം 16): ഊ & ൂ — രൂപ",
+    "title": "Lesson 16: ഊ & ൂ — രൂപ",
     "subtitle": "Long 'uu' vowel and its sign",
     "page": 25,
     "letters_introduced": [
       "ഊ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 25–26 introduce long ഊ (uu) and its vowel sign ൂ (-uu), as in രൂപ (roopa — rupee)."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -716,7 +652,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 25–26"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -745,18 +681,14 @@
   },
   {
     "id": 17,
-    "title": "Lesson 17 (പാഠം 17): ് (Chandrakkala) — പൂവ്",
+    "title": "Lesson 17: ് (Chandrakkala) — പൂവ്",
     "subtitle": "Silencing the inherent vowel",
     "page": 27,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 27 introduces the crescent-shaped chandrakkala (്). At the end of a word, it removes the inherent 'a' vowel (or leaves a very short half-u sound), as in പൂവ് (poov — flower)."
-      },
-      {
         "type": "section_heading",
-        "text": "Diacritic introduced"
+        "text": "Diacritic"
       },
       {
         "type": "diacritic_grid",
@@ -766,7 +698,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 27"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -784,7 +716,7 @@
   },
   {
     "id": 18,
-    "title": "Lesson 18 (പാഠം 18): ക — കലം, കാള",
+    "title": "Lesson 18: ക — കലം, കാള",
     "subtitle": "The first consonant of the alphabet: 'ka'",
     "page": 28,
     "letters_introduced": [
@@ -792,12 +724,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 28–29 introduce ക (ka), along with all six vowel combinations learned so far: ക, കാ, കി, കീ, കു, കൂ."
-      },
-      {
         "type": "section_heading",
-        "text": "Letter introduced"
+        "text": "Letter"
       },
       {
         "type": "letter_grid",
@@ -807,7 +735,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 28–29"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -837,7 +765,7 @@
   },
   {
     "id": 19,
-    "title": "Lesson 19 (പാഠം 19): ച & ട — ചവണ, കുട",
+    "title": "Lesson 19: ച & ട — ചവണ, കുട",
     "subtitle": "'cha' and retroflex 'Ta'",
     "page": 30,
     "letters_introduced": [
@@ -846,12 +774,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 30–31 introduce ച (cha, as in church) and ട (retroflex Ta, tongue curled back), plus all their vowel forms."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -862,7 +786,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 30–31"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -894,7 +818,7 @@
   },
   {
     "id": 20,
-    "title": "Lesson 20 (പാഠം 20): ർ, ൻ, ൺ (Chillu letters) — കതിർ, മാൻ, തൂൺ",
+    "title": "Lesson 20: ർ, ൻ, ൺ (Chillu letters) — കതിർ, മാൻ, തൂൺ",
     "subtitle": "Pure vowelless consonants",
     "page": 32,
     "letters_introduced": [
@@ -904,12 +828,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 32–33 introduce chillu letters: special shapes for consonants pronounced with zero trailing vowel: ർ (r), ൻ (n), and ൺ (N)."
-      },
-      {
         "type": "section_heading",
-        "text": "Chillu letters"
+        "text": "Chillu Letters"
       },
       {
         "type": "letter_grid",
@@ -921,7 +841,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 32–33"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -952,7 +872,7 @@
   },
   {
     "id": 21,
-    "title": "Lesson 21 (പാഠം 21): ൽ & ൾ (Chillu) — ഉരൽ, അരിവാൾ",
+    "title": "Lesson 21: ൽ & ൾ (Chillu) — ഉരൽ, അരിവാൾ",
     "subtitle": "Chillu 'l' and retroflex 'L'",
     "page": 34,
     "letters_introduced": [
@@ -961,12 +881,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 34–35 complete the five chillu letters with ൽ (pure 'l', from ല) and ൾ (pure retroflex 'L', from ള)."
-      },
-      {
         "type": "section_heading",
-        "text": "Chillu letters"
+        "text": "Chillu Letters"
       },
       {
         "type": "letter_grid",
@@ -977,7 +893,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 34–35"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1009,7 +925,7 @@
   },
   {
     "id": 22,
-    "title": "Lesson 22 (പാഠം 22): യ & ഴ — മുയൽ, മയിൽ, വാഴ",
+    "title": "Lesson 22: യ & ഴ — മുയൽ, മയിൽ, വാഴ",
     "subtitle": "'ya' and the iconic Malayalam 'zha'",
     "page": 38,
     "letters_introduced": [
@@ -1018,12 +934,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 38–39 introduce യ (ya, as in yes) and ഴ (zha) — the famous Malayalam retroflex sound heard in മഴ (mazha — rain) and കേരളം (Keralam)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1034,7 +946,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 38–39"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1064,18 +976,14 @@
   },
   {
     "id": 23,
-    "title": "Lesson 23 (പാഠം 23): ക്ക & ച്ച — കാക്ക, പൂച്ച",
+    "title": "Lesson 23: ക്ക & ച്ച — കാക്ക, പൂച്ച",
     "subtitle": "Doubled (geminate) consonants 'kka' & 'ccha'",
     "page": 40,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 40–41 introduce doubled consonants: ക + ് + ക = ക്ക (kka) and ച + ് + ച = ച്ച (ccha). Hold the consonant sound slightly longer than a single letter!"
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 40–41"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1101,18 +1009,14 @@
   },
   {
     "id": 24,
-    "title": "Lesson 24 (പാഠം 24): ട്ട & ത്ത — ചാട്ട, തത്ത",
+    "title": "Lesson 24: ട്ട & ത്ത — ചാട്ട, തത്ത",
     "subtitle": "Doubled 'TTa' and 'ththa'",
     "page": 42,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 42–43 introduce doubled ട്ട (TTa) and ത്ത (ththa), as in ചാട്ട (whip) and തത്ത (parrot)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 42–43"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1142,18 +1046,14 @@
   },
   {
     "id": 25,
-    "title": "Lesson 25 (പാഠം 25): പ്പ & ണ്ണ — കപ്പൽ, അണ്ണാൻ",
+    "title": "Lesson 25: പ്പ & ണ്ണ — കപ്പൽ, അണ്ണാൻ",
     "subtitle": "Doubled 'ppa' and 'NNa'",
     "page": 44,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 44–45 introduce doubled പ്പ (ppa) and ണ്ണ (NNa), as in കപ്പൽ (kappal — ship) and അണ്ണാൻ (annaan — squirrel)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 44–45"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1181,18 +1081,14 @@
   },
   {
     "id": 26,
-    "title": "Lesson 26 (പാഠം 26): മ്മ, ള്ള, ന്ന — കമ്മൽ, വള്ളി",
+    "title": "Lesson 26: മ്മ, ള്ള, ന്ന — കമ്മൽ, വള്ളി",
     "subtitle": "Doubled 'mma', 'LLa', 'nna'",
     "page": 46,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 46–47 introduce doubled മ്മ (mma), ള്ള (LLa), and ന്ന (nna) — including one of the most common Malayalam words, അമ്മ (amma — mother)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 46–47"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1219,18 +1115,14 @@
   },
   {
     "id": 27,
-    "title": "Lesson 27 (പാഠം 27): റ്റ, ല്ല, ൻറ — കറ്റ, പല്ലി",
+    "title": "Lesson 27: റ്റ, ല്ല, ൻറ — കറ്റ, പല്ലി",
     "subtitle": "Doubled 'tta' (റ+റ) and 'lla'",
     "page": 50,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 50–51 introduce റ്റ (pronounced like a hard alveolar 'tta'!) and ല്ല (lla), plus വ്വ (vva), യ്യ (yya), and ൻറ (nta)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 50–51"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1259,7 +1151,7 @@
   },
   {
     "id": 28,
-    "title": "Lesson 28 (പാഠം 28): എ & ഏ — എരുമ, ഏണി",
+    "title": "Lesson 28: എ & ഏ — എരുമ, ഏണി",
     "subtitle": "Short 'e' and long 'ee'",
     "page": 52,
     "letters_introduced": [
@@ -1268,12 +1160,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 52 introduces the standalone vowels എ (e, like 'e' in bed) and ഏ (ee, like 'ay' in day)."
-      },
-      {
         "type": "section_heading",
-        "text": "Vowels introduced"
+        "text": "Vowels"
       },
       {
         "type": "letter_grid",
@@ -1284,7 +1172,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 52"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1301,18 +1189,14 @@
   },
   {
     "id": 29,
-    "title": "Lesson 29 (പാഠം 29): െ & േ — പെട്ടി, പേന",
+    "title": "Lesson 29: െ & േ — പെട്ടി, പേന",
     "subtitle": "Vowel signs for 'e' and 'ee'",
     "page": 53,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 53–54 introduce െ (-e) and േ (-ee). Unlike previous signs, these sit to the LEFT of the consonant!"
-      },
-      {
         "type": "section_heading",
-        "text": "Diacritics introduced"
+        "text": "Diacritics"
       },
       {
         "type": "diacritic_grid",
@@ -1323,7 +1207,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 53–54"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1344,18 +1228,14 @@
   },
   {
     "id": 30,
-    "title": "Lesson 30 (പാഠം 30): ൻെറ / ഉടെ — എൻെറ വീട്",
+    "title": "Lesson 30: ൻെറ / ഉടെ — എൻെറ വീട്",
     "subtitle": "Possessive endings ('my', 'Raman's')",
     "page": 55,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 55 teaches possessive forms using -ൻെറ (-nte) and -യുടെ (-yude), as in എൻെറ വീട് (my house) and രാമൻെറ കുട (Raman's umbrella)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 55"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1381,17 +1261,13 @@
   },
   {
     "id": 31,
-    "title": "Lesson 31 (പാഠം 31): ഐ & ൈ — കൈ, മൈന",
+    "title": "Lesson 31: ഐ & ൈ — കൈ, മൈന",
     "subtitle": "The diphthong 'ai'",
     "page": 56,
     "letters_introduced": [
       "ഐ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 56–57 introduce the vowel ഐ (ai) and its sign ൈ (-ai), which places two loops to the left of the consonant."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -1410,7 +1286,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 56–57"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1426,7 +1302,7 @@
   },
   {
     "id": 32,
-    "title": "Lesson 32 (പാഠം 32): ഒ, ഓ, ഔ — ഒട്ടകം, ഓട്",
+    "title": "Lesson 32: ഒ, ഓ, ഔ — ഒട്ടകം, ഓട്",
     "subtitle": "Vowels 'o', 'oo', and 'au'",
     "page": 58,
     "letters_introduced": [
@@ -1436,12 +1312,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 58–59 introduce the final three standalone vowels: short ഒ (o), long ഓ (oo), and diphthong ഔ (au)."
-      },
-      {
         "type": "section_heading",
-        "text": "Vowels introduced"
+        "text": "Vowels"
       },
       {
         "type": "letter_grid",
@@ -1453,7 +1325,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 58–59"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1470,18 +1342,14 @@
   },
   {
     "id": 33,
-    "title": "Lesson 33 (പാഠം 33): ൊ, ോ, ൗ — കൊടി, കോഴി",
+    "title": "Lesson 33: ൊ, ോ, ൗ — കൊടി, കോഴി",
     "subtitle": "Surround vowel signs for 'o', 'oo', and 'au'",
     "page": 62,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 62–63 introduce ൊ (-o), ോ (-oo), and ൗ (-au), which wrap around both sides of the consonant: െ + ക + ാ = കൊ (ko)."
-      },
-      {
         "type": "section_heading",
-        "text": "Diacritics introduced"
+        "text": "Diacritics"
       },
       {
         "type": "diacritic_grid",
@@ -1493,7 +1361,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 62–63"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1511,7 +1379,7 @@
   },
   {
     "id": 34,
-    "title": "Lesson 34 (പാഠം 34): ഖ, ഗ, ഘ, ങ — നഖം, ഗണപതി",
+    "title": "Lesson 34: ഖ, ഗ, ഘ, ങ — നഖം, ഗണപതി",
     "subtitle": "Completing the 'ka' group (ka-vargam)",
     "page": 66,
     "letters_introduced": [
@@ -1522,12 +1390,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 66–67 complete the first consonant row: ഖ (kha, aspirated), ഗ (ga), ഘ (gha), and nasal ങ (nga)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1541,7 +1405,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 66–67"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1558,18 +1422,14 @@
   },
   {
     "id": 35,
-    "title": "Lesson 35 (പാഠം 35): ങ്ങ — മാങ്ങ, തേങ്ങ",
+    "title": "Lesson 35: ങ്ങ — മാങ്ങ, തേങ്ങ",
     "subtitle": "The doubled nasal 'nga'",
     "page": 68,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 68 teaches ങ്ങ (nga-nga), a signature Malayalam sound found in മാങ്ങ (maanga — mango) and തേങ്ങ (theenga — coconut)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 68"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1585,7 +1445,7 @@
   },
   {
     "id": 36,
-    "title": "Lesson 36 (പാഠം 36): ഛ, ജ, ഝ, ഞ — ഛായ, ജനൽ",
+    "title": "Lesson 36: ഛ, ജ, ഝ, ഞ — ഛായ, ജനൽ",
     "subtitle": "Completing the 'cha' group (cha-vargam)",
     "page": 69,
     "letters_introduced": [
@@ -1596,12 +1456,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 69–71 complete the palatal row: ഛ (chha), ജ (ja), ഝ (jha), and nasal ഞ (nya)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1615,7 +1471,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 69–71"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1633,18 +1489,14 @@
   },
   {
     "id": 37,
-    "title": "Lesson 37 (പാഠം 37): ഞ്ഞ — ഊഞ്ഞാൽ, മഞ്ഞ",
+    "title": "Lesson 37: ഞ്ഞ — ഊഞ്ഞാൽ, മഞ്ഞ",
     "subtitle": "Doubled 'nja' (nj)",
     "page": 74,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 74–75 teach ഞ്ഞ (nja), as in ഊഞ്ഞാൽ (oonjaal — swing) and മഞ്ഞ (manja — yellow)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Pages 74–75"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1659,7 +1511,7 @@
   },
   {
     "id": 38,
-    "title": "Lesson 38 (പാഠം 38): ഠ, ഡ, ഢ — പീഠം, ഡപ്പി",
+    "title": "Lesson 38: ഠ, ഡ, ഢ — പീഠം, ഡപ്പി",
     "subtitle": "Completing the retroflex 'Ta' group",
     "page": 76,
     "letters_introduced": [
@@ -1669,12 +1521,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 76 completes the retroflex row: ഠ (Tha), ഡ (Da), and ഢ (Dha)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1688,7 +1536,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 76"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1702,7 +1550,7 @@
   },
   {
     "id": 39,
-    "title": "Lesson 39 (പാഠം 39): ഥ, ദ, ധ — രഥം, ഗദ",
+    "title": "Lesson 39: ഥ, ദ, ധ — രഥം, ഗദ",
     "subtitle": "Completing the dental 'tha' group",
     "page": 77,
     "letters_introduced": [
@@ -1712,12 +1560,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 77 completes the dental row: ഥ (thha), ദ (da), and ധ (dha)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1731,7 +1575,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 77"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1748,7 +1592,7 @@
   },
   {
     "id": 40,
-    "title": "Lesson 40 (പാഠം 40): ഫ, ബ, ഭ — ബലൂൺ, ഭരണി",
+    "title": "Lesson 40: ഫ, ബ, ഭ — ബലൂൺ, ഭരണി",
     "subtitle": "Completing the 'pa' group (pa-vargam)",
     "page": 78,
     "letters_introduced": [
@@ -1758,12 +1602,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 78 completes the labial row: ഫ (pha), ബ (ba), and ഭ (bha)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1777,7 +1617,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Page 78"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1793,7 +1633,7 @@
   },
   {
     "id": 41,
-    "title": "Lesson 41 (പാഠം 41): ശ & ഷ — മേശ, മഷിക്കുപ്പി",
+    "title": "Lesson 41: ശ & ഷ — മേശ, മഷിക്കുപ്പി",
     "subtitle": "Palatal 'sha' and retroflex 'Sha'",
     "page": 79,
     "letters_introduced": [
@@ -1802,12 +1642,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 79–80 introduce the two 'sh' sounds: soft ശ (sha, as in sheep) and retroflex ഷ (Sha, tongue curled back)."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1818,7 +1654,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 79–80"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1836,7 +1672,7 @@
   },
   {
     "id": 42,
-    "title": "Lesson 42 (പാഠം 42): സ & ഹ — സർപ്പം, സിംഹം",
+    "title": "Lesson 42: സ & ഹ — സർപ്പം, സിംഹം",
     "subtitle": "'sa' and 'ha'",
     "page": 83,
     "letters_introduced": [
@@ -1845,12 +1681,8 @@
     ],
     "content": [
       {
-        "type": "intro",
-        "text": "Pages 83–84 introduce സ (sa) and ഹ (ha), completing the sibilant row: ശ, ഷ, സ, ഹ."
-      },
-      {
         "type": "section_heading",
-        "text": "Letters introduced"
+        "text": "Letters"
       },
       {
         "type": "letter_grid",
@@ -1863,7 +1695,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 83–84"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1880,17 +1712,13 @@
   },
   {
     "id": 43,
-    "title": "Lesson 43 (പാഠം 43): ഋ & ൃ — ഋഷി, നൃത്തം",
+    "title": "Lesson 43: ഋ & ൃ — ഋഷി, നൃത്തം",
     "subtitle": "Vocalic 'ru' and its vowel sign",
     "page": 85,
     "letters_introduced": [
       "ഋ"
     ],
     "content": [
-      {
-        "type": "intro",
-        "text": "Pages 85–86 introduce ഋ (ru) and its subscript sign ൃ (-ru), found in Sanskrit-derived words like ഋഷി (sage), നൃത്തം (dance), and കൃഷി (agriculture)."
-      },
       {
         "type": "section_heading",
         "text": "Vowel & Diacritic"
@@ -1909,7 +1737,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Words on Pages 85–86"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1925,18 +1753,14 @@
   },
   {
     "id": 44,
-    "title": "Lesson 44 (പാഠം 44): ങ്ക, ഞ്ച, ണ്ട — ചിലങ്ക, സഞ്ചി, ചെണ്ട",
+    "title": "Lesson 44: ങ്ക, ഞ്ച, ണ്ട — ചിലങ്ക, സഞ്ചി, ചെണ്ട",
     "subtitle": "Nasal + stop conjuncts",
     "page": 87,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 87 introduces nasal-stop conjuncts: ങ്ക (nka), ഞ്ച (nja), and ണ്ട (nda). Tap any word and 'Break it down' to see the two consonants joined by chandrakkala."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 87"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1952,18 +1776,14 @@
   },
   {
     "id": 45,
-    "title": "Lesson 45 (പാഠം 45): ന്ത & മ്പ — പന്തം, പമ്പരം",
+    "title": "Lesson 45: ന്ത & മ്പ — പന്തം, പമ്പരം",
     "subtitle": "Conjuncts 'ntha' and 'mpa'",
     "page": 88,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 88 introduces ന്ത (ntha) and മ്പ (mpa/mba), as in പന്തം (torch), പമ്പരം (spinning top), and സന്തോഷം (happiness)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 88"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -1979,18 +1799,14 @@
   },
   {
     "id": 46,
-    "title": "Lesson 46 (പാഠം 46): ക്ര & ര്യ — ചക്രം, സൂര്യൻ",
+    "title": "Lesson 46: ക്ര & ര്യ — ചക്രം, സൂര്യൻ",
     "subtitle": "Consonant + 'ra' and 'ya' conjuncts",
     "page": 89,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 89 introduces the curved 'ra' conjunct mark (ക്ര, ത്ര, ദ്ര, പ്ര, ഗ്ര, ശ്ര) and the trailing 'ya' mark (ര്യ, ക്യ, ഗ്യ, ധ്യ)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 89"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2007,18 +1823,14 @@
   },
   {
     "id": 47,
-    "title": "Lesson 47 (പാഠം 47): പ്ല & സ്വ — പ്ലാവ്, സ്വർണ്ണമാല",
+    "title": "Lesson 47: പ്ല & സ്വ — പ്ലാവ്, സ്വർണ്ണമാല",
     "subtitle": "Consonant + 'la' and 'va' conjuncts",
     "page": 90,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 90 introduces subscript 'la' (പ്ല, ക്ല, ഗ്ല) and trailing 'va' (സ്വ, ജ്വ, ദ്വ) conjuncts."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 90"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2033,18 +1845,14 @@
   },
   {
     "id": 48,
-    "title": "Lesson 48 (പാഠം 48): ദ്ദ & ക്ഷ — മദ്ദളം, പക്ഷി",
+    "title": "Lesson 48: ദ്ദ & ക്ഷ — മദ്ദളം, പക്ഷി",
     "subtitle": "Conjuncts 'dda' and 'ksha'",
     "page": 93,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 93 introduces ദ്ദ (dda), ഗ്ഗ (gga), ജ്ജ (jja), and ക്ഷ (ksha, ക + ് + ഷ)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 93"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2058,18 +1866,14 @@
   },
   {
     "id": 49,
-    "title": "Lesson 49 (പാഠം 49): സ്ത, ക്ത, ഷ്ട — പുസ്തകം",
+    "title": "Lesson 49: സ്ത, ക്ത, ഷ്ട — പുസ്തകം",
     "subtitle": "Cluster conjuncts with chandrakkala",
     "page": 94,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 94 shows consonant clusters written with a visible chandrakkala between letters: സ്ത (stha), ക്ത (ktha), ത്ന (thna), ഷ്ട (shta)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 94"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2085,18 +1889,14 @@
   },
   {
     "id": 50,
-    "title": "Lesson 50 (പാഠം 50): ന്ധ, ന്ദ, ജ്ഞ — മഹാത്മാഗാന്ധി",
+    "title": "Lesson 50: ന്ധ, ന്ദ, ജ്ഞ — മഹാത്മാഗാന്ധി",
     "subtitle": "Nasal-dental & 'jna' conjuncts",
     "page": 95,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 95 teaches ന്ധ (ndha), ന്ദ (nda), ന്ഥ (ntha), ജ്ഞ (jna), and ഞ്ജ (nja)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 95"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2111,18 +1911,14 @@
   },
   {
     "id": 51,
-    "title": "Lesson 51 (പാഠം 51): ന്ദ്ര & ന്ത്ര — ചന്ദ്രൻ",
+    "title": "Lesson 51: ന്ദ്ര & ന്ത്ര — ചന്ദ്രൻ",
     "subtitle": "Three-consonant conjuncts",
     "page": 96,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Page 96 finishes the script introduction with three-letter clusters like ന്ദ്ര (ndra), ന്ത്ര (nthra), ക്ഷ്മ (kshma), ത്സ്യ (thsya), and സ്ത്റ (sthra)."
-      },
-      {
         "type": "section_heading",
-        "text": "Words on Page 96"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2138,18 +1934,14 @@
   },
   {
     "id": 52,
-    "title": "Lesson 52 (പാഠം 52): പഞ്ചാരക്കുഞ്ഞു",
+    "title": "Lesson 52: പഞ്ചാരക്കുഞ്ഞു",
     "subtitle": "Pancharakkunju (poem)",
     "page": 97,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 97. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2167,18 +1959,14 @@
   },
   {
     "id": 53,
-    "title": "Lesson 53 (പാഠം 53): കാക്കയുടെ കൗശലം",
+    "title": "Lesson 53: കാക്കയുടെ കൗശലം",
     "subtitle": "The Crow's Cleverness (story)",
     "page": 98,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 98. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2196,18 +1984,14 @@
   },
   {
     "id": 54,
-    "title": "Lesson 54 (പാഠം 54): മേരിക്കുണ്ടൊരു കുഞ്ഞാട്",
+    "title": "Lesson 54: മേരിക്കുണ്ടൊരു കുഞ്ഞാട്",
     "subtitle": "Mary Had a Little Lamb (poem)",
     "page": 102,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 102. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2225,18 +2009,14 @@
   },
   {
     "id": 55,
-    "title": "Lesson 55 (പാഠം 55): ഓടിയണഞ്ഞു കുഞ്ഞാട്",
+    "title": "Lesson 55: ഓടിയണഞ്ഞു കുഞ്ഞാട്",
     "subtitle": "The Lamb Came Running (poem)",
     "page": 103,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 103. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2254,18 +2034,14 @@
   },
   {
     "id": 56,
-    "title": "Lesson 56 (പാഠം 56): വികൃതിയായ കുരങ്ങൻ",
+    "title": "Lesson 56: വികൃതിയായ കുരങ്ങൻ",
     "subtitle": "The Mischievous Monkey (story)",
     "page": 104,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 104. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2283,18 +2059,14 @@
   },
   {
     "id": 57,
-    "title": "Lesson 57 (പാഠം 57): പാടിയുറക്കും കടലമ്മ",
+    "title": "Lesson 57: പാടിയുറക്കും കടലമ്മ",
     "subtitle": "Mother Sea Singing to Sleep (poem)",
     "page": 108,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 108. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2312,18 +2084,14 @@
   },
   {
     "id": 58,
-    "title": "Lesson 58 (പാഠം 58): പയ്യനും കഴുതയും",
+    "title": "Lesson 58: പയ്യനും കഴുതയും",
     "subtitle": "The Boy and the Donkey (story)",
     "page": 109,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 109. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2341,18 +2109,14 @@
   },
   {
     "id": 59,
-    "title": "Lesson 59 (പാഠം 59): നർത്തനമാടാൻ വരൂ മയിലേ",
+    "title": "Lesson 59: നർത്തനമാടാൻ വരൂ മയിലേ",
     "subtitle": "Come Dance, O Peacock (poem)",
     "page": 114,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 114. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2370,18 +2134,14 @@
   },
   {
     "id": 60,
-    "title": "Lesson 60 (പാഠം 60): സൂര്യൻ",
+    "title": "Lesson 60: സൂര്യൻ",
     "subtitle": "The Sun",
     "page": 116,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 116. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2392,7 +2152,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2410,18 +2170,14 @@
   },
   {
     "id": 61,
-    "title": "Lesson 61 (പാഠം 61): ചന്ദ്രനും നക്ഷത്രങ്ങളും",
+    "title": "Lesson 61: ചന്ദ്രനും നക്ഷത്രങ്ങളും",
     "subtitle": "The Moon and the Stars",
     "page": 117,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 117. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2431,7 +2187,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2449,18 +2205,14 @@
   },
   {
     "id": 62,
-    "title": "Lesson 62 (പാഠം 62): ജീവികൾ",
+    "title": "Lesson 62: ജീവികൾ",
     "subtitle": "Living Creatures",
     "page": 118,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 118. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2470,7 +2222,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2488,18 +2240,14 @@
   },
   {
     "id": 63,
-    "title": "Lesson 63 (പാഠം 63): ജീവികൾ സഞ്ചരിക്കുന്നു",
+    "title": "Lesson 63: ജീവികൾ സഞ്ചരിക്കുന്നു",
     "subtitle": "How Creatures Move",
     "page": 119,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 119. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2517,18 +2265,14 @@
   },
   {
     "id": 64,
-    "title": "Lesson 64 (പാഠം 64): അരുമ മകൾക്കു തരികയില്ലേ?",
+    "title": "Lesson 64: അരുമ മകൾക്കു തരികയില്ലേ?",
     "subtitle": "Won't You Give to Your Dear Daughter? (poem)",
     "page": 120,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 120. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2540,18 +2284,14 @@
   },
   {
     "id": 65,
-    "title": "Lesson 65 (പാഠം 65): സസ്യങ്ങൾ",
+    "title": "Lesson 65: സസ്യങ്ങൾ",
     "subtitle": "Plants",
     "page": 121,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 121. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2561,7 +2301,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2579,18 +2319,14 @@
   },
   {
     "id": 66,
-    "title": "Lesson 66 (പാഠം 66): പദാർത്ഥങ്ങൾ",
+    "title": "Lesson 66: പദാർത്ഥങ്ങൾ",
     "subtitle": "Matter & Air",
     "page": 122,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 122. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2600,7 +2336,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2618,18 +2354,14 @@
   },
   {
     "id": 67,
-    "title": "Lesson 67 (പാഠം 67): ഭക്ഷണം",
+    "title": "Lesson 67: ഭക്ഷണം",
     "subtitle": "Food",
     "page": 123,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 123. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Key vocabulary"
+        "text": "Words"
       },
       {
         "type": "word_examples",
@@ -2639,7 +2371,7 @@
       },
       {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2657,18 +2389,14 @@
   },
   {
     "id": 68,
-    "title": "Lesson 68 (പാഠം 68): വീട്",
+    "title": "Lesson 68: വീട്",
     "subtitle": "House",
     "page": 125,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 125. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
@@ -2686,18 +2414,14 @@
   },
   {
     "id": 69,
-    "title": "Lesson 69 (പാഠം 69): വസ്ത്രം",
+    "title": "Lesson 69: വസ്ത്രം",
     "subtitle": "Clothing",
     "page": 126,
     "letters_introduced": [],
     "content": [
       {
-        "type": "intro",
-        "text": "Textbook reading from Page 126. Tap any Malayalam word in the passage to see its meaning or break it down into letters and diacritics."
-      },
-      {
         "type": "section_heading",
-        "text": "Reading passage"
+        "text": "Reading"
       },
       {
         "type": "sentence",
