@@ -114,6 +114,10 @@ with open("data/letters.json", encoding="utf-8") as f:
     letters = json.load(f)
 with open("data/vocabulary.json", encoding="utf-8") as f:
     vocab = json.load(f)
+daily_audio = {}
+if os.path.exists("data/daily_audio.json"):
+    with open("data/daily_audio.json", encoding="utf-8") as f:
+        daily_audio = json.load(f)
 
 print(f"=== Letters ({len(letters)}) ===")
 for ch, info in letters.items():
@@ -128,6 +132,10 @@ for w in vocab:
     key = w.get("audio_key")
     if key:
         synthesize(w["ml"], WORD_STYLE, f"audio/words/{key}.m4a")
+
+print(f"\n=== Daily Phrase Words ({len(daily_audio)}) ===")
+for ml, key in daily_audio.items():
+    synthesize(ml, WORD_STYLE, f"audio/words/{key}.m4a")
 
 if os.path.exists(tmp_wav):
     os.remove(tmp_wav)

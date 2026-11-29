@@ -3,7 +3,7 @@
 // ============================================================
 
 import { loadLang } from './i18n.js';
-import { loadAll, getLesson, getAllLessons, getWordById, getWordByMl, getLetter, getRandomDailyPhrase } from './data.js';
+import { loadAll, getLesson, getAllLessons, getWordById, getAudioKeyForWord, getLetter, getRandomDailyPhrase } from './data.js';
 import { renderLesson, renderDailyBlock } from './lessons.js';
 import * as Audio from './audio.js';
 
@@ -186,8 +186,8 @@ async function _handleInteraction(target) {
   const dailyWord = target.closest('[data-daily-word]');
   if (dailyWord) {
     const ml = dailyWord.dataset.dailyWord;
-    const known = getWordByMl(ml);
-    Audio.play(known ? `words/${known.audio_key || known.rom}` : null, ml);
+    const key = getAudioKeyForWord(ml);
+    Audio.play(key ? `words/${key}` : null, ml);
     _flashPlaying(dailyWord);
     return;
   }
@@ -224,12 +224,12 @@ async function _handleInteraction(target) {
     return;
   }
 
-  // 5. Sentence word without vocabulary entry -> immediate TTS + peek bar
+  // 5. Sentence word without vocabulary entry -> play daily audio if available, else TTS + peek bar
   const rawWord = target.closest('[data-raw-word]');
   if (rawWord) {
     const ml = rawWord.dataset.rawWord;
-    const known = getWordByMl(ml);
-    Audio.play(known ? `words/${known.audio_key || known.rom}` : null, ml);
+    const key = getAudioKeyForWord(ml);
+    Audio.play(key ? `words/${key}` : null, ml);
     _flashPlaying(rawWord);
     _showSentencePeek(rawWord, { ml, rawWord: ml });
     return;
