@@ -4,9 +4,19 @@
 
 import { loadLang } from './i18n.js';
 import { loadAll, getLesson, getAllLessons, getWordById, getLetter } from './data.js';
-import { init as initPopover, openWord, openLetter, openDiacritic, openBreakdown } from './popover.js';
 import { renderLesson } from './lessons.js';
 import * as Audio from './audio.js';
+
+let _popoverPromise = null;
+async function getPopover() {
+  if (!_popoverPromise) {
+    _popoverPromise = import('./popover.js').then(mod => {
+      mod.init();
+      return mod;
+    });
+  }
+  return _popoverPromise;
+}
 
 let _currentId = 1;
 let _totalLessons = 0;
@@ -35,7 +45,6 @@ async function init() {
 
   _totalLessons = getAllLessons().length;
 
-  initPopover();
   _setupNavigation();
   _setupEventDelegation();
   _setupDots();
@@ -136,30 +145,37 @@ function _showSentencePeek(sentEl, { ml, rom, en, wordId, rawWord }) {
   peek.hidden = false;
 }
 
-function _handleInteraction(target) {
-  // 1. Explicit info/details button -> open popover
+async function _handleInteraction(target) {
+  // 1. Explicit info/details button -> lazy-load popover & open
   const infoLetter = target.closest('[data-info-letter]');
   if (infoLetter) {
-    openLetter(infoLetter.dataset.infoLetter);
+    const pv = await getPopover();
+    pv.openLetter(infoLetter.dataset.infoLetter);
     return;
   }
 
   const infoWord = target.closest('[data-info-word]');
   if (infoWord) {
     const word = getWordById(infoWord.dataset.infoWord);
-    if (word) { openWord(word); return; }
+    if (word) {
+      const pv = await getPopover();
+      pv.openWord(word);
+      return;
+    }
   }
 
   const infoRaw = target.closest('[data-info-raw]');
   if (infoRaw) {
-    openBreakdown(infoRaw.dataset.infoRaw);
+    const pv = await getPopover();
+    pv.openBreakdown(infoRaw.dataset.infoRaw);
     return;
   }
 
-  // 2. Diacritic card (explanation-focused) -> open popover
+  // 2. Diacritic card (explanation-focused) -> lazy-load popover & open
   const diacriticCard = target.closest('[data-diacritic]');
   if (diacriticCard) {
-    openDiacritic(diacriticCard.dataset.diacritic);
+    const pv = await getPopover();
+    pv.openDiacritic(diacriticCard.dataset.diacritic);
     return;
   }
 

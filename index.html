@@ -10,10 +10,18 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Learn Malayalam</title>
 
-  <!-- Noto Sans Malayalam — best Unicode coverage for the script -->
+  <!-- Preload app data in parallel with CSS/JS -->
+  <link rel="preload" href="i18n/en.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preload" href="data/letters.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preload" href="data/diacritics.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preload" href="data/vocabulary.json" as="fetch" crossorigin="anonymous" />
+  <link rel="preload" href="data/lessons.json" as="fetch" crossorigin="anonymous" />
+
+  <!-- Noto Sans Malayalam — non-blocking load so system Malayalam font renders immediately -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
 
   <link rel="stylesheet" href="css/style.css" />
 </head>
