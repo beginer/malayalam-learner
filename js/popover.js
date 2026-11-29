@@ -52,6 +52,11 @@ export function openDiacritic(char) {
   _openWith({ type: 'diacritic', char, data: Data.getDiacritic(char) });
 }
 
+export function openBreakdown(wordMl, wordRom = '') {
+  const tokens = tokenize(wordMl);
+  _openWith({ type: 'breakdown', tokens, wordMl, wordRom });
+}
+
 export function close() {
   _stack = [];
   Audio.stop();

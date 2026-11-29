@@ -211,22 +211,32 @@ button:focus-visible {
   cursor: not-allowed;
 }
 
-.lesson-dots {
+.lesson-picker {
+  flex: 1;
+  min-width: 0;
   display: flex;
-  gap: 6px;
-  align-items: center;
+  justify-content: center;
 }
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--clr-border);
-  transition: all var(--dur-fast) ease;
+.lesson-select {
+  width: 100%;
+  max-width: 220px;
+  height: 40px;
+  padding: 0 var(--sp-sm);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--clr-border);
+  background: var(--clr-bg);
+  color: var(--clr-text);
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
 }
-.dot--active {
-  width: 20px;
-  border-radius: 4px;
-  background: var(--clr-brand);
+
+.diacritic-card {
+  border-color: var(--clr-accent);
+}
+.diacritic-card .lc-glyph {
+  color: var(--clr-accent);
 }
 
 

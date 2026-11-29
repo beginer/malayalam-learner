@@ -39,6 +39,10 @@ function _renderBlock(block) {
       el.innerHTML = _letterGrid(block.letters);
       break;
 
+    case 'diacritic_grid':
+      el.innerHTML = _diacriticGrid(block.diacritics);
+      break;
+
     case 'word_examples':
       el.innerHTML = _wordExamples(block.word_ids);
       break;
