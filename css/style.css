@@ -347,6 +347,30 @@ button:focus-visible {
   font-weight: 600;
 }
 .sp-btn:hover { background: var(--clr-brand); color: #fff; }
+
+/* ——— Daily Word card ——— */
+.lb--daily {
+  margin-top: var(--sp-xl);
+  padding-top: var(--sp-md);
+  border-top: 2px dashed var(--clr-border);
+}
+.daily-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--sp-sm);
+}
+.daily-header .lb-heading { margin-bottom: 0; }
+.daily-refresh {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--clr-brand);
+  background: var(--clr-brand-soft);
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+}
+.daily-refresh:hover { background: var(--clr-brand); color: #fff; }
+.daily-word-card { margin-bottom: var(--sp-sm); }
 .letter-card:hover, .letter-card:focus-visible {
   border-color: var(--clr-brand);
   box-shadow: 0 6px 20px rgba(91,33,182,.18);

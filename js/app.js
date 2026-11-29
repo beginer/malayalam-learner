@@ -3,8 +3,8 @@
 // ============================================================
 
 import { loadLang } from './i18n.js';
-import { loadAll, getLesson, getAllLessons, getWordById, getLetter } from './data.js';
-import { renderLesson } from './lessons.js';
+import { loadAll, getLesson, getAllLessons, getWordById, getWordByMl, getLetter, getRandomDailyPhrase } from './data.js';
+import { renderLesson, renderDailyBlock } from './lessons.js';
 import * as Audio from './audio.js';
 
 let _popoverPromise = null;
@@ -167,7 +167,28 @@ async function _handleInteraction(target) {
   const infoRaw = target.closest('[data-info-raw]');
   if (infoRaw) {
     const pv = await getPopover();
-    pv.openBreakdown(infoRaw.dataset.infoRaw);
+    pv.openBreakdown(infoRaw.dataset.infoRaw, infoRaw.dataset.infoRom || '');
+    return;
+  }
+
+  // Daily word refresh button
+  const refreshBtn = target.closest('[data-daily-refresh]');
+  if (refreshBtn) {
+    const next = getRandomDailyPhrase(refreshBtn.dataset.dailyRefresh);
+    const oldBlock = refreshBtn.closest('.lb--daily');
+    if (next && oldBlock) {
+      oldBlock.replaceWith(renderDailyBlock(next));
+    }
+    return;
+  }
+
+  // Daily word card -> play audio immediately (prefer pre-recorded word if present)
+  const dailyWord = target.closest('[data-daily-word]');
+  if (dailyWord) {
+    const ml = dailyWord.dataset.dailyWord;
+    const known = getWordByMl(ml);
+    Audio.play(known ? `words/${known.audio_key || known.rom}` : null, ml);
+    _flashPlaying(dailyWord);
     return;
   }
 
@@ -207,7 +228,8 @@ async function _handleInteraction(target) {
   const rawWord = target.closest('[data-raw-word]');
   if (rawWord) {
     const ml = rawWord.dataset.rawWord;
-    Audio.play(null, ml);
+    const known = getWordByMl(ml);
+    Audio.play(known ? `words/${known.audio_key || known.rom}` : null, ml);
     _flashPlaying(rawWord);
     _showSentencePeek(rawWord, { ml, rawWord: ml });
     return;

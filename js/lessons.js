@@ -17,7 +17,43 @@ export function renderLesson(lesson) {
     wrapper.appendChild(_renderBlock(block));
   }
 
+  const daily = Data.getRandomDailyPhrase();
+  if (daily) {
+    wrapper.appendChild(renderDailyBlock(daily));
+  }
+
   return wrapper;
+}
+
+export function renderDailyBlock(item) {
+  const el = document.createElement('div');
+  el.className = 'lb lb--daily';
+  const phraseSentence = _sentence({
+    ml: item.phrase_ml,
+    rom: item.phrase_rom,
+    en: item.phrase_en,
+  });
+
+  el.innerHTML = `
+    <div class="daily-header">
+      <h3 class="lb-heading">Daily Word</h3>
+      <button type="button" class="daily-refresh" data-daily-refresh="${item.word_ml}"
+              aria-label="Show another daily word">↻ Another</button>
+    </div>
+    <div class="word-card daily-word-card" role="button" tabindex="0"
+         data-daily-word="${item.word_ml}"
+         aria-label="Hear ${item.word_ml}, ${item.word_en}">
+      <span class="wc-ml ml-text">${item.word_ml}</span>
+      <div class="wc-info">
+        <span class="wc-rom">${item.word_rom}</span>
+        <span class="wc-en">${item.word_en}</span>
+      </div>
+      <button type="button" class="card-info-btn card-info-btn--word"
+              data-info-raw="${item.word_ml}" data-info-rom="${item.word_rom}"
+              aria-label="Break down ${item.word_ml}" title="Break down">ⓘ</button>
+    </div>
+    <div class="daily-phrase">${phraseSentence}</div>`;
+  return el;
 }
 
 // ——— Block renderers ———
