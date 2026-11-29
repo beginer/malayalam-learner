@@ -1,11 +1,2765 @@
 [
-  { "id": "w001", "lesson": 1, "ml": "പറ",   "rom": "para",   "en": "para (traditional grain-measuring vessel)", "pos": "noun",      "audio_key": "para"   },
-  { "id": "w002", "lesson": 2, "ml": "പന",   "rom": "pana",   "en": "palmyra palm tree",                        "pos": "noun",      "audio_key": "pana"   },
-  { "id": "w003", "lesson": 3, "ml": "തറ",   "rom": "thara",  "en": "raised platform, floor, foundation",       "pos": "noun",      "audio_key": "thara"  },
-  { "id": "w004", "lesson": 3, "ml": "പത",   "rom": "patha",  "en": "foam, froth, lather",                      "pos": "noun",      "audio_key": "patha"  },
-  { "id": "w005", "lesson": 4, "ml": "തല",   "rom": "thala",  "en": "head",                                     "pos": "noun",      "audio_key": "thala"  },
-  { "id": "w006", "lesson": 4, "ml": "പല",   "rom": "pala",   "en": "many, several, various",                   "pos": "adjective", "audio_key": "pala"   },
-  { "id": "w007", "lesson": 5, "ml": "വല",   "rom": "vala",   "en": "net (fishing net, web)",                   "pos": "noun",      "audio_key": "vala"   },
-  { "id": "w008", "lesson": 5, "ml": "റവ",   "rom": "rava",   "en": "semolina (suji)",                          "pos": "noun",      "audio_key": "rava"   },
-  { "id": "w009", "lesson": 5, "ml": "പറവ",  "rom": "parava", "en": "bird",                                     "pos": "noun",      "audio_key": "parava" }
+  {
+    "id": "w001",
+    "lesson": 1,
+    "ml": "പറ",
+    "rom": "para",
+    "en": "para (traditional grain-measuring vessel)",
+    "pos": "noun",
+    "audio_key": "para"
+  },
+  {
+    "id": "w002",
+    "lesson": 2,
+    "ml": "പന",
+    "rom": "pana",
+    "en": "palmyra palm tree",
+    "pos": "noun",
+    "audio_key": "pana"
+  },
+  {
+    "id": "w003",
+    "lesson": 3,
+    "ml": "തറ",
+    "rom": "thara",
+    "en": "raised platform, floor, foundation",
+    "pos": "noun",
+    "audio_key": "thara"
+  },
+  {
+    "id": "w004",
+    "lesson": 3,
+    "ml": "പത",
+    "rom": "patha",
+    "en": "foam, froth, lather",
+    "pos": "noun",
+    "audio_key": "patha"
+  },
+  {
+    "id": "w005",
+    "lesson": 4,
+    "ml": "തല",
+    "rom": "thala",
+    "en": "head",
+    "pos": "noun",
+    "audio_key": "thala"
+  },
+  {
+    "id": "w006",
+    "lesson": 4,
+    "ml": "പല",
+    "rom": "pala",
+    "en": "many, several, various",
+    "pos": "adjective",
+    "audio_key": "pala"
+  },
+  {
+    "id": "w007",
+    "lesson": 5,
+    "ml": "വല",
+    "rom": "vala",
+    "en": "net (fishing net, web)",
+    "pos": "noun",
+    "audio_key": "vala"
+  },
+  {
+    "id": "w008",
+    "lesson": 5,
+    "ml": "റവ",
+    "rom": "rava",
+    "en": "semolina (suji)",
+    "pos": "noun",
+    "audio_key": "rava"
+  },
+  {
+    "id": "w009",
+    "lesson": 5,
+    "ml": "പറവ",
+    "rom": "parava",
+    "en": "bird",
+    "pos": "noun",
+    "audio_key": "parava"
+  },
+  {
+    "id": "w010",
+    "lesson": 6,
+    "ml": "മല",
+    "rom": "mala",
+    "en": "mountain, hill",
+    "pos": "noun",
+    "audio_key": "mala"
+  },
+  {
+    "id": "w011",
+    "lesson": 6,
+    "ml": "മറ",
+    "rom": "mara",
+    "en": "screen, cover, forgetfulness",
+    "pos": "noun",
+    "audio_key": "mara"
+  },
+  {
+    "id": "w012",
+    "lesson": 7,
+    "ml": "മാല",
+    "rom": "maala",
+    "en": "garland, necklace",
+    "pos": "noun",
+    "audio_key": "maala"
+  },
+  {
+    "id": "w013",
+    "lesson": 7,
+    "ml": "പാത",
+    "rom": "paatha",
+    "en": "path, road",
+    "pos": "noun",
+    "audio_key": "paatha"
+  },
+  {
+    "id": "w014",
+    "lesson": 7,
+    "ml": "പാറ",
+    "rom": "paara",
+    "en": "rock, boulder",
+    "pos": "noun",
+    "audio_key": "paara"
+  },
+  {
+    "id": "w015",
+    "lesson": 7,
+    "ml": "പാന",
+    "rom": "paana",
+    "en": "earthen pot",
+    "pos": "noun",
+    "audio_key": "paana"
+  },
+  {
+    "id": "w016",
+    "lesson": 8,
+    "ml": "താമര",
+    "rom": "thaamara",
+    "en": "lotus",
+    "pos": "noun",
+    "audio_key": "thaamara"
+  },
+  {
+    "id": "w017",
+    "lesson": 8,
+    "ml": "വര",
+    "rom": "vara",
+    "en": "line, streak",
+    "pos": "noun",
+    "audio_key": "vara"
+  },
+  {
+    "id": "w018",
+    "lesson": 8,
+    "ml": "നര",
+    "rom": "nara",
+    "en": "grey hair",
+    "pos": "noun",
+    "audio_key": "nara"
+  },
+  {
+    "id": "w019",
+    "lesson": 9,
+    "ml": "മരം",
+    "rom": "maram",
+    "en": "tree",
+    "pos": "noun",
+    "audio_key": "maram"
+  },
+  {
+    "id": "w020",
+    "lesson": 9,
+    "ml": "പാലം",
+    "rom": "paalam",
+    "en": "bridge",
+    "pos": "noun",
+    "audio_key": "paalam"
+  },
+  {
+    "id": "w021",
+    "lesson": 9,
+    "ml": "മാനം",
+    "rom": "maanam",
+    "en": "sky, honour",
+    "pos": "noun",
+    "audio_key": "maanam"
+  },
+  {
+    "id": "w022",
+    "lesson": 9,
+    "ml": "താരം",
+    "rom": "thaaram",
+    "en": "star",
+    "pos": "noun",
+    "audio_key": "thaaram"
+  },
+  {
+    "id": "w023",
+    "lesson": 9,
+    "ml": "പാവം",
+    "rom": "paavam",
+    "en": "poor, innocent",
+    "pos": "adjective",
+    "audio_key": "paavam"
+  },
+  {
+    "id": "w024",
+    "lesson": 9,
+    "ml": "താലം",
+    "rom": "thaalam",
+    "en": "plate, tray",
+    "pos": "noun",
+    "audio_key": "thaalam"
+  },
+  {
+    "id": "w025",
+    "lesson": 9,
+    "ml": "വരാം",
+    "rom": "varaam",
+    "en": "will come",
+    "pos": "verb",
+    "audio_key": "varaam"
+  },
+  {
+    "id": "w026",
+    "lesson": 9,
+    "ml": "തരാം",
+    "rom": "tharaam",
+    "en": "will give",
+    "pos": "verb",
+    "audio_key": "tharaam"
+  },
+  {
+    "id": "w027",
+    "lesson": 10,
+    "ml": "അരം",
+    "rom": "aram",
+    "en": "file (tool)",
+    "pos": "noun",
+    "audio_key": "aram"
+  },
+  {
+    "id": "w028",
+    "lesson": 10,
+    "ml": "ആന",
+    "rom": "aana",
+    "en": "elephant",
+    "pos": "noun",
+    "audio_key": "aana"
+  },
+  {
+    "id": "w029",
+    "lesson": 10,
+    "ml": "അല",
+    "rom": "ala",
+    "en": "wave",
+    "pos": "noun",
+    "audio_key": "ala"
+  },
+  {
+    "id": "w030",
+    "lesson": 10,
+    "ml": "ആല",
+    "rom": "aala",
+    "en": "banyan tree, shed",
+    "pos": "noun",
+    "audio_key": "aala"
+  },
+  {
+    "id": "w031",
+    "lesson": 10,
+    "ml": "അറ",
+    "rom": "ara",
+    "en": "room, chamber",
+    "pos": "noun",
+    "audio_key": "ara"
+  },
+  {
+    "id": "w032",
+    "lesson": 10,
+    "ml": "ആമ",
+    "rom": "aama",
+    "en": "tortoise, turtle",
+    "pos": "noun",
+    "audio_key": "aama"
+  },
+  {
+    "id": "w033",
+    "lesson": 11,
+    "ml": "അരണ",
+    "rom": "arana",
+    "en": "skink (garden lizard)",
+    "pos": "noun",
+    "audio_key": "arana"
+  },
+  {
+    "id": "w034",
+    "lesson": 11,
+    "ml": "അണ",
+    "rom": "ana",
+    "en": "dam, anna (coin)",
+    "pos": "noun",
+    "audio_key": "ana"
+  },
+  {
+    "id": "w035",
+    "lesson": 11,
+    "ml": "പണം",
+    "rom": "panam",
+    "en": "money",
+    "pos": "noun",
+    "audio_key": "panam"
+  },
+  {
+    "id": "w036",
+    "lesson": 11,
+    "ml": "മണം",
+    "rom": "manam",
+    "en": "smell, fragrance",
+    "pos": "noun",
+    "audio_key": "manam"
+  },
+  {
+    "id": "w037",
+    "lesson": 11,
+    "ml": "തരണം",
+    "rom": "tharanam",
+    "en": "must give",
+    "pos": "verb",
+    "audio_key": "tharanam"
+  },
+  {
+    "id": "w038",
+    "lesson": 11,
+    "ml": "വരണം",
+    "rom": "varanam",
+    "en": "must come",
+    "pos": "verb",
+    "audio_key": "varanam"
+  },
+  {
+    "id": "w039",
+    "lesson": 12,
+    "ml": "ഇല",
+    "rom": "ila",
+    "en": "leaf",
+    "pos": "noun",
+    "audio_key": "ila"
+  },
+  {
+    "id": "w040",
+    "lesson": 12,
+    "ml": "മണി",
+    "rom": "mani",
+    "en": "bell, gem, hour",
+    "pos": "noun",
+    "audio_key": "mani"
+  },
+  {
+    "id": "w041",
+    "lesson": 12,
+    "ml": "ഇമ",
+    "rom": "ima",
+    "en": "eyelid",
+    "pos": "noun",
+    "audio_key": "ima"
+  },
+  {
+    "id": "w042",
+    "lesson": 12,
+    "ml": "ഇണ",
+    "rom": "ina",
+    "en": "pair, mate",
+    "pos": "noun",
+    "audio_key": "ina"
+  },
+  {
+    "id": "w043",
+    "lesson": 12,
+    "ml": "ഇര",
+    "rom": "ira",
+    "en": "prey, bait",
+    "pos": "noun",
+    "audio_key": "ira"
+  },
+  {
+    "id": "w044",
+    "lesson": 12,
+    "ml": "അരി",
+    "rom": "ari",
+    "en": "rice",
+    "pos": "noun",
+    "audio_key": "ari"
+  },
+  {
+    "id": "w045",
+    "lesson": 12,
+    "ml": "ആണി",
+    "rom": "aani",
+    "en": "nail (metal)",
+    "pos": "noun",
+    "audio_key": "aani"
+  },
+  {
+    "id": "w046",
+    "lesson": 12,
+    "ml": "പണി",
+    "rom": "pani",
+    "en": "work, job",
+    "pos": "noun",
+    "audio_key": "pani"
+  },
+  {
+    "id": "w047",
+    "lesson": 12,
+    "ml": "നിറം",
+    "rom": "niram",
+    "en": "color",
+    "pos": "noun",
+    "audio_key": "niram"
+  },
+  {
+    "id": "w048",
+    "lesson": 12,
+    "ml": "നിലം",
+    "rom": "nilam",
+    "en": "ground, land, floor",
+    "pos": "noun",
+    "audio_key": "nilam"
+  },
+  {
+    "id": "w049",
+    "lesson": 12,
+    "ml": "വില",
+    "rom": "vila",
+    "en": "price, value",
+    "pos": "noun",
+    "audio_key": "vila"
+  },
+  {
+    "id": "w050",
+    "lesson": 13,
+    "ml": "ഈറ",
+    "rom": "iira",
+    "en": "reed",
+    "pos": "noun",
+    "audio_key": "iira"
+  },
+  {
+    "id": "w051",
+    "lesson": 13,
+    "ml": "ഈണം",
+    "rom": "iinam",
+    "en": "tune, melody",
+    "pos": "noun",
+    "audio_key": "iinam"
+  },
+  {
+    "id": "w052",
+    "lesson": 13,
+    "ml": "പീലി",
+    "rom": "peeli",
+    "en": "peacock feather",
+    "pos": "noun",
+    "audio_key": "peeli"
+  },
+  {
+    "id": "w053",
+    "lesson": 13,
+    "ml": "വീണ",
+    "rom": "veena",
+    "en": "veena (musical instrument)",
+    "pos": "noun",
+    "audio_key": "veena"
+  },
+  {
+    "id": "w054",
+    "lesson": 13,
+    "ml": "നീലം",
+    "rom": "neelam",
+    "en": "blue",
+    "pos": "noun",
+    "audio_key": "neelam"
+  },
+  {
+    "id": "w055",
+    "lesson": 13,
+    "ml": "താലി",
+    "rom": "thaali",
+    "en": "necklace, wedding pendant",
+    "pos": "noun",
+    "audio_key": "thaali"
+  },
+  {
+    "id": "w056",
+    "lesson": 14,
+    "ml": "തവള",
+    "rom": "thavala",
+    "en": "frog",
+    "pos": "noun",
+    "audio_key": "thavala"
+  },
+  {
+    "id": "w057",
+    "lesson": 14,
+    "ml": "തള",
+    "rom": "thala_ank",
+    "en": "anklet",
+    "pos": "noun",
+    "audio_key": "thala_ank"
+  },
+  {
+    "id": "w058",
+    "lesson": 14,
+    "ml": "വള",
+    "rom": "vala_bangle",
+    "en": "bangle",
+    "pos": "noun",
+    "audio_key": "vala_bangle"
+  },
+  {
+    "id": "w059",
+    "lesson": 14,
+    "ml": "നീളം",
+    "rom": "neelam_len",
+    "en": "length",
+    "pos": "noun",
+    "audio_key": "neelam_len"
+  },
+  {
+    "id": "w060",
+    "lesson": 14,
+    "ml": "താളം",
+    "rom": "thaalam_rhy",
+    "en": "rhythm, beat",
+    "pos": "noun",
+    "audio_key": "thaalam_rhy"
+  },
+  {
+    "id": "w061",
+    "lesson": 14,
+    "ml": "വിള",
+    "rom": "vila_crop",
+    "en": "crop, harvest",
+    "pos": "noun",
+    "audio_key": "vila_crop"
+  },
+  {
+    "id": "w062",
+    "lesson": 15,
+    "ml": "ഉറി",
+    "rom": "uri",
+    "en": "hanging pot-sling",
+    "pos": "noun",
+    "audio_key": "uri"
+  },
+  {
+    "id": "w063",
+    "lesson": 15,
+    "ml": "പുലി",
+    "rom": "puli",
+    "en": "leopard",
+    "pos": "noun",
+    "audio_key": "puli"
+  },
+  {
+    "id": "w064",
+    "lesson": 15,
+    "ml": "ഉമി",
+    "rom": "umi",
+    "en": "rice husk",
+    "pos": "noun",
+    "audio_key": "umi"
+  },
+  {
+    "id": "w065",
+    "lesson": 15,
+    "ml": "ഉളി",
+    "rom": "uli",
+    "en": "chisel",
+    "pos": "noun",
+    "audio_key": "uli"
+  },
+  {
+    "id": "w066",
+    "lesson": 15,
+    "ml": "മുറം",
+    "rom": "muram",
+    "en": "winnowing basket",
+    "pos": "noun",
+    "audio_key": "muram"
+  },
+  {
+    "id": "w067",
+    "lesson": 15,
+    "ml": "പുര",
+    "rom": "pura",
+    "en": "house, hut",
+    "pos": "noun",
+    "audio_key": "pura"
+  },
+  {
+    "id": "w068",
+    "lesson": 15,
+    "ml": "തുണ",
+    "rom": "thuna",
+    "en": "support, companion",
+    "pos": "noun",
+    "audio_key": "thuna"
+  },
+  {
+    "id": "w069",
+    "lesson": 15,
+    "ml": "വരും",
+    "rom": "varum",
+    "en": "will come",
+    "pos": "verb",
+    "audio_key": "varum"
+  },
+  {
+    "id": "w070",
+    "lesson": 15,
+    "ml": "തരും",
+    "rom": "tharum",
+    "en": "will give",
+    "pos": "verb",
+    "audio_key": "tharum"
+  },
+  {
+    "id": "w071",
+    "lesson": 16,
+    "ml": "രൂപ",
+    "rom": "roopa",
+    "en": "rupee, form",
+    "pos": "noun",
+    "audio_key": "roopa"
+  },
+  {
+    "id": "w072",
+    "lesson": 16,
+    "ml": "ഊമ",
+    "rom": "ooma",
+    "en": "mute person",
+    "pos": "noun",
+    "audio_key": "ooma"
+  },
+  {
+    "id": "w073",
+    "lesson": 16,
+    "ml": "ഊതി",
+    "rom": "oothi",
+    "en": "blew",
+    "pos": "verb",
+    "audio_key": "oothi"
+  },
+  {
+    "id": "w074",
+    "lesson": 16,
+    "ml": "മൂല",
+    "rom": "moola",
+    "en": "corner",
+    "pos": "noun",
+    "audio_key": "moola"
+  },
+  {
+    "id": "w075",
+    "lesson": 16,
+    "ml": "മൂളി",
+    "rom": "mooli",
+    "en": "hummed",
+    "pos": "verb",
+    "audio_key": "mooli"
+  },
+  {
+    "id": "w076",
+    "lesson": 16,
+    "ml": "വരൂ",
+    "rom": "varoo",
+    "en": "please come",
+    "pos": "verb",
+    "audio_key": "varoo"
+  },
+  {
+    "id": "w077",
+    "lesson": 16,
+    "ml": "തരൂ",
+    "rom": "tharoo",
+    "en": "please give",
+    "pos": "verb",
+    "audio_key": "tharoo"
+  },
+  {
+    "id": "w078",
+    "lesson": 16,
+    "ml": "തീ",
+    "rom": "thee",
+    "en": "fire",
+    "pos": "noun",
+    "audio_key": "thee"
+  },
+  {
+    "id": "w079",
+    "lesson": 17,
+    "ml": "പൂവ്",
+    "rom": "poov",
+    "en": "flower",
+    "pos": "noun",
+    "audio_key": "poov"
+  },
+  {
+    "id": "w080",
+    "lesson": 17,
+    "ml": "നാല്",
+    "rom": "naal",
+    "en": "four",
+    "pos": "number",
+    "audio_key": "naal"
+  },
+  {
+    "id": "w081",
+    "lesson": 17,
+    "ml": "നാവ്",
+    "rom": "naav",
+    "en": "tongue",
+    "pos": "noun",
+    "audio_key": "naav"
+  },
+  {
+    "id": "w082",
+    "lesson": 17,
+    "ml": "നൂറ്",
+    "rom": "noor",
+    "en": "hundred",
+    "pos": "number",
+    "audio_key": "noor"
+  },
+  {
+    "id": "w083",
+    "lesson": 17,
+    "ml": "ആറ്",
+    "rom": "aar",
+    "en": "six, river",
+    "pos": "number",
+    "audio_key": "aar"
+  },
+  {
+    "id": "w084",
+    "lesson": 17,
+    "ml": "അത്",
+    "rom": "ath",
+    "en": "that",
+    "pos": "pronoun",
+    "audio_key": "ath"
+  },
+  {
+    "id": "w085",
+    "lesson": 17,
+    "ml": "ഇത്",
+    "rom": "ith",
+    "en": "this",
+    "pos": "pronoun",
+    "audio_key": "ith"
+  },
+  {
+    "id": "w086",
+    "lesson": 18,
+    "ml": "കലം",
+    "rom": "kalam",
+    "en": "pot",
+    "pos": "noun",
+    "audio_key": "kalam"
+  },
+  {
+    "id": "w087",
+    "lesson": 18,
+    "ml": "കാള",
+    "rom": "kaala",
+    "en": "bull, ox",
+    "pos": "noun",
+    "audio_key": "kaala"
+  },
+  {
+    "id": "w088",
+    "lesson": 18,
+    "ml": "കളി",
+    "rom": "kali",
+    "en": "play, game",
+    "pos": "noun",
+    "audio_key": "kali"
+  },
+  {
+    "id": "w089",
+    "lesson": 18,
+    "ml": "കിളി",
+    "rom": "kili",
+    "en": "bird",
+    "pos": "noun",
+    "audio_key": "kili"
+  },
+  {
+    "id": "w090",
+    "lesson": 18,
+    "ml": "കീരി",
+    "rom": "keeri",
+    "en": "mongoose",
+    "pos": "noun",
+    "audio_key": "keeri"
+  },
+  {
+    "id": "w091",
+    "lesson": 18,
+    "ml": "കുളി",
+    "rom": "kuli",
+    "en": "bath",
+    "pos": "noun",
+    "audio_key": "kuli"
+  },
+  {
+    "id": "w092",
+    "lesson": 18,
+    "ml": "കൂലി",
+    "rom": "kooli",
+    "en": "wage",
+    "pos": "noun",
+    "audio_key": "kooli"
+  },
+  {
+    "id": "w093",
+    "lesson": 18,
+    "ml": "കുരുവി",
+    "rom": "kuruvi",
+    "en": "sparrow",
+    "pos": "noun",
+    "audio_key": "kuruvi"
+  },
+  {
+    "id": "w094",
+    "lesson": 18,
+    "ml": "അകം",
+    "rom": "akam",
+    "en": "inside",
+    "pos": "noun",
+    "audio_key": "akam"
+  },
+  {
+    "id": "w095",
+    "lesson": 19,
+    "ml": "ചവണ",
+    "rom": "chavana",
+    "en": "tongs",
+    "pos": "noun",
+    "audio_key": "chavana"
+  },
+  {
+    "id": "w096",
+    "lesson": 19,
+    "ml": "കുട",
+    "rom": "kuda",
+    "en": "umbrella",
+    "pos": "noun",
+    "audio_key": "kuda"
+  },
+  {
+    "id": "w097",
+    "lesson": 19,
+    "ml": "ചാരം",
+    "rom": "chaaram",
+    "en": "ash",
+    "pos": "noun",
+    "audio_key": "chaaram"
+  },
+  {
+    "id": "w098",
+    "lesson": 19,
+    "ml": "ചിരി",
+    "rom": "chiri",
+    "en": "smile, laugh",
+    "pos": "noun",
+    "audio_key": "chiri"
+  },
+  {
+    "id": "w099",
+    "lesson": 19,
+    "ml": "ചീര",
+    "rom": "cheera",
+    "en": "spinach, amaranth",
+    "pos": "noun",
+    "audio_key": "cheera"
+  },
+  {
+    "id": "w100",
+    "lesson": 19,
+    "ml": "ചുമട്",
+    "rom": "chumad",
+    "en": "load, burden",
+    "pos": "noun",
+    "audio_key": "chumad"
+  },
+  {
+    "id": "w101",
+    "lesson": 19,
+    "ml": "ചൂട്",
+    "rom": "chood",
+    "en": "heat",
+    "pos": "noun",
+    "audio_key": "chood"
+  },
+  {
+    "id": "w102",
+    "lesson": 19,
+    "ml": "വടി",
+    "rom": "vadi",
+    "en": "stick",
+    "pos": "noun",
+    "audio_key": "vadi"
+  },
+  {
+    "id": "w103",
+    "lesson": 19,
+    "ml": "ആട്",
+    "rom": "aad",
+    "en": "goat",
+    "pos": "noun",
+    "audio_key": "aad"
+  },
+  {
+    "id": "w104",
+    "lesson": 19,
+    "ml": "വീട്",
+    "rom": "veed",
+    "en": "house, home",
+    "pos": "noun",
+    "audio_key": "veed"
+  },
+  {
+    "id": "w105",
+    "lesson": 19,
+    "ml": "കുതിര",
+    "rom": "kuthira",
+    "en": "horse",
+    "pos": "noun",
+    "audio_key": "kuthira"
+  },
+  {
+    "id": "w106",
+    "lesson": 20,
+    "ml": "കതിർ",
+    "rom": "kathir",
+    "en": "ear of grain",
+    "pos": "noun",
+    "audio_key": "kathir"
+  },
+  {
+    "id": "w107",
+    "lesson": 20,
+    "ml": "മാൻ",
+    "rom": "maan",
+    "en": "deer",
+    "pos": "noun",
+    "audio_key": "maan"
+  },
+  {
+    "id": "w108",
+    "lesson": 20,
+    "ml": "തൂൺ",
+    "rom": "thoon",
+    "en": "pillar",
+    "pos": "noun",
+    "audio_key": "thoon"
+  },
+  {
+    "id": "w109",
+    "lesson": 20,
+    "ml": "തളിർ",
+    "rom": "thalir",
+    "en": "tender leaf",
+    "pos": "noun",
+    "audio_key": "thalir"
+  },
+  {
+    "id": "w110",
+    "lesson": 20,
+    "ml": "മലർ",
+    "rom": "malar",
+    "en": "blossom",
+    "pos": "noun",
+    "audio_key": "malar"
+  },
+  {
+    "id": "w111",
+    "lesson": 20,
+    "ml": "അവൻ",
+    "rom": "avan",
+    "en": "he (that)",
+    "pos": "pronoun",
+    "audio_key": "avan"
+  },
+  {
+    "id": "w112",
+    "lesson": 20,
+    "ml": "ഇവൻ",
+    "rom": "ivan",
+    "en": "he (this)",
+    "pos": "pronoun",
+    "audio_key": "ivan"
+  },
+  {
+    "id": "w113",
+    "lesson": 20,
+    "ml": "മീൻ",
+    "rom": "meen",
+    "en": "fish",
+    "pos": "noun",
+    "audio_key": "meen"
+  },
+  {
+    "id": "w114",
+    "lesson": 20,
+    "ml": "കൂമൻ",
+    "rom": "kooman",
+    "en": "owl",
+    "pos": "noun",
+    "audio_key": "kooman"
+  },
+  {
+    "id": "w115",
+    "lesson": 20,
+    "ml": "പൂവൻ",
+    "rom": "poovan",
+    "en": "rooster",
+    "pos": "noun",
+    "audio_key": "poovan"
+  },
+  {
+    "id": "w116",
+    "lesson": 21,
+    "ml": "ഉരൽ",
+    "rom": "ural",
+    "en": "mortar",
+    "pos": "noun",
+    "audio_key": "ural"
+  },
+  {
+    "id": "w117",
+    "lesson": 21,
+    "ml": "അരിവാൾ",
+    "rom": "arivaal",
+    "en": "sickle",
+    "pos": "noun",
+    "audio_key": "arivaal"
+  },
+  {
+    "id": "w118",
+    "lesson": 21,
+    "ml": "പാൽ",
+    "rom": "paal",
+    "en": "milk",
+    "pos": "noun",
+    "audio_key": "paal"
+  },
+  {
+    "id": "w119",
+    "lesson": 21,
+    "ml": "കാൽ",
+    "rom": "kaal",
+    "en": "leg, foot",
+    "pos": "noun",
+    "audio_key": "kaal"
+  },
+  {
+    "id": "w120",
+    "lesson": 21,
+    "ml": "തൂവൽ",
+    "rom": "thooval",
+    "en": "feather",
+    "pos": "noun",
+    "audio_key": "thooval"
+  },
+  {
+    "id": "w121",
+    "lesson": 21,
+    "ml": "വാതിൽ",
+    "rom": "vaathil",
+    "en": "door",
+    "pos": "noun",
+    "audio_key": "vaathil"
+  },
+  {
+    "id": "w122",
+    "lesson": 21,
+    "ml": "വിരൽ",
+    "rom": "viral",
+    "en": "finger",
+    "pos": "noun",
+    "audio_key": "viral"
+  },
+  {
+    "id": "w123",
+    "lesson": 21,
+    "ml": "കടൽ",
+    "rom": "kadal",
+    "en": "sea, ocean",
+    "pos": "noun",
+    "audio_key": "kadal"
+  },
+  {
+    "id": "w124",
+    "lesson": 21,
+    "ml": "അവൾ",
+    "rom": "aval",
+    "en": "she (that)",
+    "pos": "pronoun",
+    "audio_key": "aval"
+  },
+  {
+    "id": "w125",
+    "lesson": 21,
+    "ml": "ഇവൾ",
+    "rom": "ival",
+    "en": "she (this)",
+    "pos": "pronoun",
+    "audio_key": "ival"
+  },
+  {
+    "id": "w126",
+    "lesson": 21,
+    "ml": "ആൽമരം",
+    "rom": "aalmaram",
+    "en": "banyan tree",
+    "pos": "noun",
+    "audio_key": "aalmaram"
+  },
+  {
+    "id": "w127",
+    "lesson": 22,
+    "ml": "മുയൽ",
+    "rom": "muyal",
+    "en": "rabbit, hare",
+    "pos": "noun",
+    "audio_key": "muyal"
+  },
+  {
+    "id": "w128",
+    "lesson": 22,
+    "ml": "മയിൽ",
+    "rom": "mayil",
+    "en": "peacock",
+    "pos": "noun",
+    "audio_key": "mayil"
+  },
+  {
+    "id": "w129",
+    "lesson": 22,
+    "ml": "വയൽ",
+    "rom": "vayal",
+    "en": "paddy field",
+    "pos": "noun",
+    "audio_key": "vayal"
+  },
+  {
+    "id": "w130",
+    "lesson": 22,
+    "ml": "കുയിൽ",
+    "rom": "kuyil",
+    "en": "koel (cuckoo)",
+    "pos": "noun",
+    "audio_key": "kuyil"
+  },
+  {
+    "id": "w131",
+    "lesson": 22,
+    "ml": "ചായ",
+    "rom": "chaaya",
+    "en": "tea",
+    "pos": "noun",
+    "audio_key": "chaaya"
+  },
+  {
+    "id": "w132",
+    "lesson": 22,
+    "ml": "വാഴ",
+    "rom": "vaazha",
+    "en": "banana plant",
+    "pos": "noun",
+    "audio_key": "vaazha"
+  },
+  {
+    "id": "w133",
+    "lesson": 22,
+    "ml": "മഴ",
+    "rom": "mazha",
+    "en": "rain",
+    "pos": "noun",
+    "audio_key": "mazha"
+  },
+  {
+    "id": "w134",
+    "lesson": 22,
+    "ml": "പഴം",
+    "rom": "pazham",
+    "en": "ripe fruit, banana",
+    "pos": "noun",
+    "audio_key": "pazham"
+  },
+  {
+    "id": "w135",
+    "lesson": 22,
+    "ml": "പുഴ",
+    "rom": "puzha",
+    "en": "river",
+    "pos": "noun",
+    "audio_key": "puzha"
+  },
+  {
+    "id": "w136",
+    "lesson": 23,
+    "ml": "കാക്ക",
+    "rom": "kaakka",
+    "en": "crow",
+    "pos": "noun",
+    "audio_key": "kaakka"
+  },
+  {
+    "id": "w137",
+    "lesson": 23,
+    "ml": "പൂച്ച",
+    "rom": "poocha",
+    "en": "cat",
+    "pos": "noun",
+    "audio_key": "poocha"
+  },
+  {
+    "id": "w138",
+    "lesson": 23,
+    "ml": "ചക്ക",
+    "rom": "chakka",
+    "en": "jackfruit",
+    "pos": "noun",
+    "audio_key": "chakka"
+  },
+  {
+    "id": "w139",
+    "lesson": 23,
+    "ml": "ഈച്ച",
+    "rom": "eecha",
+    "en": "housefly",
+    "pos": "noun",
+    "audio_key": "eecha"
+  },
+  {
+    "id": "w140",
+    "lesson": 23,
+    "ml": "പച്ച",
+    "rom": "pacha",
+    "en": "green, raw",
+    "pos": "adjective",
+    "audio_key": "pacha"
+  },
+  {
+    "id": "w141",
+    "lesson": 24,
+    "ml": "ചാട്ട",
+    "rom": "chaatta",
+    "en": "whip",
+    "pos": "noun",
+    "audio_key": "chaatta"
+  },
+  {
+    "id": "w142",
+    "lesson": 24,
+    "ml": "തത്ത",
+    "rom": "thaththa",
+    "en": "parrot",
+    "pos": "noun",
+    "audio_key": "thaththa"
+  },
+  {
+    "id": "w143",
+    "lesson": 24,
+    "ml": "മുട്ട",
+    "rom": "mutta",
+    "en": "egg",
+    "pos": "noun",
+    "audio_key": "mutta"
+  },
+  {
+    "id": "w144",
+    "lesson": 24,
+    "ml": "പട്ടം",
+    "rom": "pattam",
+    "en": "kite",
+    "pos": "noun",
+    "audio_key": "pattam"
+  },
+  {
+    "id": "w145",
+    "lesson": 24,
+    "ml": "കുട്ടി",
+    "rom": "kutty",
+    "en": "child",
+    "pos": "noun",
+    "audio_key": "kutty"
+  },
+  {
+    "id": "w146",
+    "lesson": 24,
+    "ml": "പട്ടി",
+    "rom": "patty",
+    "en": "dog",
+    "pos": "noun",
+    "audio_key": "patty"
+  },
+  {
+    "id": "w147",
+    "lesson": 24,
+    "ml": "കത്തി",
+    "rom": "kaththi",
+    "en": "knife",
+    "pos": "noun",
+    "audio_key": "kaththi"
+  },
+  {
+    "id": "w148",
+    "lesson": 24,
+    "ml": "വിത്ത്",
+    "rom": "vithth",
+    "en": "seed",
+    "pos": "noun",
+    "audio_key": "vithth"
+  },
+  {
+    "id": "w149",
+    "lesson": 24,
+    "ml": "പത്ത്",
+    "rom": "pathth",
+    "en": "ten",
+    "pos": "number",
+    "audio_key": "pathth"
+  },
+  {
+    "id": "w150",
+    "lesson": 25,
+    "ml": "കപ്പൽ",
+    "rom": "kappal",
+    "en": "ship",
+    "pos": "noun",
+    "audio_key": "kappal"
+  },
+  {
+    "id": "w151",
+    "lesson": 25,
+    "ml": "അണ്ണാൻ",
+    "rom": "annaan",
+    "en": "squirrel",
+    "pos": "noun",
+    "audio_key": "annaan"
+  },
+  {
+    "id": "w152",
+    "lesson": 25,
+    "ml": "അപ്പം",
+    "rom": "appam",
+    "en": "appam (rice pancake)",
+    "pos": "noun",
+    "audio_key": "appam"
+  },
+  {
+    "id": "w153",
+    "lesson": 25,
+    "ml": "കാപ്പി",
+    "rom": "kaappi",
+    "en": "coffee",
+    "pos": "noun",
+    "audio_key": "kaappi"
+  },
+  {
+    "id": "w154",
+    "lesson": 25,
+    "ml": "ഉപ്പ്",
+    "rom": "upp",
+    "en": "salt",
+    "pos": "noun",
+    "audio_key": "upp"
+  },
+  {
+    "id": "w155",
+    "lesson": 25,
+    "ml": "കണ്ണീർ",
+    "rom": "kanneer",
+    "en": "tears",
+    "pos": "noun",
+    "audio_key": "kanneer"
+  },
+  {
+    "id": "w156",
+    "lesson": 25,
+    "ml": "കണ്ണ്",
+    "rom": "kann",
+    "en": "eye",
+    "pos": "noun",
+    "audio_key": "kann"
+  },
+  {
+    "id": "w157",
+    "lesson": 26,
+    "ml": "കമ്മൽ",
+    "rom": "kammal",
+    "en": "earring",
+    "pos": "noun",
+    "audio_key": "kammal"
+  },
+  {
+    "id": "w158",
+    "lesson": 26,
+    "ml": "വള്ളി",
+    "rom": "valli",
+    "en": "vine, creeper",
+    "pos": "noun",
+    "audio_key": "valli"
+  },
+  {
+    "id": "w159",
+    "lesson": 26,
+    "ml": "അമ്മ",
+    "rom": "amma",
+    "en": "mother",
+    "pos": "noun",
+    "audio_key": "amma"
+  },
+  {
+    "id": "w160",
+    "lesson": 26,
+    "ml": "വള്ളം",
+    "rom": "vallam",
+    "en": "boat, canoe",
+    "pos": "noun",
+    "audio_key": "vallam"
+  },
+  {
+    "id": "w161",
+    "lesson": 26,
+    "ml": "മിന്നൽ",
+    "rom": "minnal",
+    "en": "lightning",
+    "pos": "noun",
+    "audio_key": "minnal"
+  },
+  {
+    "id": "w162",
+    "lesson": 26,
+    "ml": "കുന്ന്",
+    "rom": "kunn",
+    "en": "hill",
+    "pos": "noun",
+    "audio_key": "kunn"
+  },
+  {
+    "id": "w163",
+    "lesson": 27,
+    "ml": "കറ്റ",
+    "rom": "katta",
+    "en": "sheaf of grain",
+    "pos": "noun",
+    "audio_key": "katta"
+  },
+  {
+    "id": "w164",
+    "lesson": 27,
+    "ml": "പല്ലി",
+    "rom": "palli",
+    "en": "house lizard",
+    "pos": "noun",
+    "audio_key": "palli"
+  },
+  {
+    "id": "w165",
+    "lesson": 27,
+    "ml": "കാറ്റ്",
+    "rom": "kaatt",
+    "en": "wind",
+    "pos": "noun",
+    "audio_key": "kaatt"
+  },
+  {
+    "id": "w166",
+    "lesson": 27,
+    "ml": "മുറ്റം",
+    "rom": "muttam",
+    "en": "courtyard",
+    "pos": "noun",
+    "audio_key": "muttam"
+  },
+  {
+    "id": "w167",
+    "lesson": 27,
+    "ml": "ചുറ്റിക",
+    "rom": "chuttika",
+    "en": "hammer",
+    "pos": "noun",
+    "audio_key": "chuttika"
+  },
+  {
+    "id": "w168",
+    "lesson": 27,
+    "ml": "മുല്ല",
+    "rom": "mulla",
+    "en": "jasmine",
+    "pos": "noun",
+    "audio_key": "mulla"
+  },
+  {
+    "id": "w169",
+    "lesson": 27,
+    "ml": "കല്ല്",
+    "rom": "kall",
+    "en": "stone",
+    "pos": "noun",
+    "audio_key": "kall"
+  },
+  {
+    "id": "w170",
+    "lesson": 27,
+    "ml": "പല്ല്",
+    "rom": "pall",
+    "en": "tooth",
+    "pos": "noun",
+    "audio_key": "pall"
+  },
+  {
+    "id": "w171",
+    "lesson": 28,
+    "ml": "എരുമ",
+    "rom": "eruma",
+    "en": "buffalo",
+    "pos": "noun",
+    "audio_key": "eruma"
+  },
+  {
+    "id": "w172",
+    "lesson": 28,
+    "ml": "ഏണി",
+    "rom": "eeni",
+    "en": "ladder",
+    "pos": "noun",
+    "audio_key": "eeni"
+  },
+  {
+    "id": "w173",
+    "lesson": 28,
+    "ml": "എലി",
+    "rom": "eli",
+    "en": "rat, mouse",
+    "pos": "noun",
+    "audio_key": "eli"
+  },
+  {
+    "id": "w174",
+    "lesson": 28,
+    "ml": "എണ്ണ",
+    "rom": "enna",
+    "en": "oil",
+    "pos": "noun",
+    "audio_key": "enna"
+  },
+  {
+    "id": "w175",
+    "lesson": 28,
+    "ml": "എട്ട്",
+    "rom": "ett",
+    "en": "eight",
+    "pos": "number",
+    "audio_key": "ett"
+  },
+  {
+    "id": "w176",
+    "lesson": 28,
+    "ml": "ഏഴ്",
+    "rom": "eezh",
+    "en": "seven",
+    "pos": "number",
+    "audio_key": "eezh"
+  },
+  {
+    "id": "w177",
+    "lesson": 29,
+    "ml": "പെട്ടി",
+    "rom": "petti",
+    "en": "box, suitcase",
+    "pos": "noun",
+    "audio_key": "petti"
+  },
+  {
+    "id": "w178",
+    "lesson": 29,
+    "ml": "പേന",
+    "rom": "peena",
+    "en": "pen",
+    "pos": "noun",
+    "audio_key": "peena"
+  },
+  {
+    "id": "w179",
+    "lesson": 29,
+    "ml": "ചെടി",
+    "rom": "chedi",
+    "en": "plant",
+    "pos": "noun",
+    "audio_key": "chedi"
+  },
+  {
+    "id": "w180",
+    "lesson": 29,
+    "ml": "ചെവി",
+    "rom": "chevi",
+    "en": "ear",
+    "pos": "noun",
+    "audio_key": "chevi"
+  },
+  {
+    "id": "w181",
+    "lesson": 29,
+    "ml": "വെള്ളം",
+    "rom": "vellam",
+    "en": "water",
+    "pos": "noun",
+    "audio_key": "vellam"
+  },
+  {
+    "id": "w182",
+    "lesson": 29,
+    "ml": "നെയ്യ്",
+    "rom": "neyy",
+    "en": "ghee",
+    "pos": "noun",
+    "audio_key": "neyy"
+  },
+  {
+    "id": "w183",
+    "lesson": 29,
+    "ml": "നെല്ല്",
+    "rom": "nell",
+    "en": "paddy",
+    "pos": "noun",
+    "audio_key": "nell"
+  },
+  {
+    "id": "w184",
+    "lesson": 29,
+    "ml": "വേര്",
+    "rom": "veer",
+    "en": "root",
+    "pos": "noun",
+    "audio_key": "veer"
+  },
+  {
+    "id": "w185",
+    "lesson": 29,
+    "ml": "പേര്",
+    "rom": "peer",
+    "en": "name",
+    "pos": "noun",
+    "audio_key": "peer"
+  },
+  {
+    "id": "w186",
+    "lesson": 29,
+    "ml": "തേൻ",
+    "rom": "theen",
+    "en": "honey",
+    "pos": "noun",
+    "audio_key": "theen"
+  },
+  {
+    "id": "w187",
+    "lesson": 30,
+    "ml": "എൻെറ",
+    "rom": "ente",
+    "en": "my",
+    "pos": "pronoun",
+    "audio_key": "ente"
+  },
+  {
+    "id": "w188",
+    "lesson": 30,
+    "ml": "നിഴൽ",
+    "rom": "nizhal",
+    "en": "shadow",
+    "pos": "noun",
+    "audio_key": "nizhal"
+  },
+  {
+    "id": "w189",
+    "lesson": 30,
+    "ml": "വെളുപ്പ്",
+    "rom": "velupp",
+    "en": "white",
+    "pos": "noun",
+    "audio_key": "velupp"
+  },
+  {
+    "id": "w190",
+    "lesson": 30,
+    "ml": "കറുപ്പ്",
+    "rom": "karupp",
+    "en": "black",
+    "pos": "noun",
+    "audio_key": "karupp"
+  },
+  {
+    "id": "w191",
+    "lesson": 30,
+    "ml": "ചുവപ്പ്",
+    "rom": "chuvapp",
+    "en": "red",
+    "pos": "noun",
+    "audio_key": "chuvapp"
+  },
+  {
+    "id": "w192",
+    "lesson": 31,
+    "ml": "കൈ",
+    "rom": "kai",
+    "en": "hand",
+    "pos": "noun",
+    "audio_key": "kai"
+  },
+  {
+    "id": "w193",
+    "lesson": 31,
+    "ml": "മൈന",
+    "rom": "maina",
+    "en": "myna bird",
+    "pos": "noun",
+    "audio_key": "maina"
+  },
+  {
+    "id": "w194",
+    "lesson": 31,
+    "ml": "പൈതൽ",
+    "rom": "paithal",
+    "en": "child",
+    "pos": "noun",
+    "audio_key": "paithal"
+  },
+  {
+    "id": "w195",
+    "lesson": 31,
+    "ml": "മൈതാനം",
+    "rom": "maithaanam",
+    "en": "open ground, field",
+    "pos": "noun",
+    "audio_key": "maithaanam"
+  },
+  {
+    "id": "w196",
+    "lesson": 31,
+    "ml": "കൈതച്ചക്ക",
+    "rom": "kaithachakka",
+    "en": "pineapple",
+    "pos": "noun",
+    "audio_key": "kaithachakka"
+  },
+  {
+    "id": "w197",
+    "lesson": 32,
+    "ml": "ഒട്ടകം",
+    "rom": "ottakam",
+    "en": "camel",
+    "pos": "noun",
+    "audio_key": "ottakam"
+  },
+  {
+    "id": "w198",
+    "lesson": 32,
+    "ml": "ഓട്",
+    "rom": "ood",
+    "en": "roof tile",
+    "pos": "noun",
+    "audio_key": "ood"
+  },
+  {
+    "id": "w199",
+    "lesson": 32,
+    "ml": "ഒന്ന്",
+    "rom": "onn",
+    "en": "one",
+    "pos": "number",
+    "audio_key": "onn"
+  },
+  {
+    "id": "w200",
+    "lesson": 32,
+    "ml": "ഒരു",
+    "rom": "oru",
+    "en": "a, one",
+    "pos": "adjective",
+    "audio_key": "oru"
+  },
+  {
+    "id": "w201",
+    "lesson": 32,
+    "ml": "ഓല",
+    "rom": "oola",
+    "en": "palm frond",
+    "pos": "noun",
+    "audio_key": "oola"
+  },
+  {
+    "id": "w202",
+    "lesson": 32,
+    "ml": "ഓണം",
+    "rom": "oonam",
+    "en": "Onam festival",
+    "pos": "noun",
+    "audio_key": "oonam"
+  },
+  {
+    "id": "w203",
+    "lesson": 33,
+    "ml": "കൊടി",
+    "rom": "kodi",
+    "en": "flag",
+    "pos": "noun",
+    "audio_key": "kodi"
+  },
+  {
+    "id": "w204",
+    "lesson": 33,
+    "ml": "കോഴി",
+    "rom": "koozhi",
+    "en": "chicken, rooster",
+    "pos": "noun",
+    "audio_key": "koozhi"
+  },
+  {
+    "id": "w205",
+    "lesson": 33,
+    "ml": "കൗതുകം",
+    "rom": "kauthukam",
+    "en": "curiosity, wonder",
+    "pos": "noun",
+    "audio_key": "kauthukam"
+  },
+  {
+    "id": "w206",
+    "lesson": 33,
+    "ml": "പൊടി",
+    "rom": "podi",
+    "en": "dust, powder",
+    "pos": "noun",
+    "audio_key": "podi"
+  },
+  {
+    "id": "w207",
+    "lesson": 33,
+    "ml": "തൊപ്പി",
+    "rom": "thoppi",
+    "en": "cap, hat",
+    "pos": "noun",
+    "audio_key": "thoppi"
+  },
+  {
+    "id": "w208",
+    "lesson": 33,
+    "ml": "മോതിരം",
+    "rom": "moothiram",
+    "en": "ring",
+    "pos": "noun",
+    "audio_key": "moothiram"
+  },
+  {
+    "id": "w209",
+    "lesson": 33,
+    "ml": "ചോറ്",
+    "rom": "choor",
+    "en": "cooked rice",
+    "pos": "noun",
+    "audio_key": "choor"
+  },
+  {
+    "id": "w210",
+    "lesson": 34,
+    "ml": "നഖം",
+    "rom": "nakham",
+    "en": "fingernail",
+    "pos": "noun",
+    "audio_key": "nakham"
+  },
+  {
+    "id": "w211",
+    "lesson": 34,
+    "ml": "മുഖം",
+    "rom": "mukham",
+    "en": "face",
+    "pos": "noun",
+    "audio_key": "mukham"
+  },
+  {
+    "id": "w212",
+    "lesson": 34,
+    "ml": "ഗണപതി",
+    "rom": "ganapathi",
+    "en": "Ganapathi",
+    "pos": "noun",
+    "audio_key": "ganapathi"
+  },
+  {
+    "id": "w213",
+    "lesson": 34,
+    "ml": "ഘടികാരം",
+    "rom": "ghadikaaram",
+    "en": "clock",
+    "pos": "noun",
+    "audio_key": "ghadikaaram"
+  },
+  {
+    "id": "w214",
+    "lesson": 34,
+    "ml": "മേഘം",
+    "rom": "meegham",
+    "en": "cloud",
+    "pos": "noun",
+    "audio_key": "meegham"
+  },
+  {
+    "id": "w215",
+    "lesson": 34,
+    "ml": "രോഗം",
+    "rom": "roogam",
+    "en": "disease",
+    "pos": "noun",
+    "audio_key": "roogam"
+  },
+  {
+    "id": "w216",
+    "lesson": 35,
+    "ml": "മാങ്ങ",
+    "rom": "maanga",
+    "en": "mango",
+    "pos": "noun",
+    "audio_key": "maanga"
+  },
+  {
+    "id": "w217",
+    "lesson": 35,
+    "ml": "തേങ്ങ",
+    "rom": "theenga",
+    "en": "coconut",
+    "pos": "noun",
+    "audio_key": "theenga"
+  },
+  {
+    "id": "w218",
+    "lesson": 35,
+    "ml": "ചങ്ങല",
+    "rom": "changala",
+    "en": "chain",
+    "pos": "noun",
+    "audio_key": "changala"
+  },
+  {
+    "id": "w219",
+    "lesson": 35,
+    "ml": "കുരങ്ങൻ",
+    "rom": "kurangan",
+    "en": "monkey",
+    "pos": "noun",
+    "audio_key": "kurangan"
+  },
+  {
+    "id": "w220",
+    "lesson": 35,
+    "ml": "തെങ്ങ്",
+    "rom": "theng",
+    "en": "coconut tree",
+    "pos": "noun",
+    "audio_key": "theng"
+  },
+  {
+    "id": "w221",
+    "lesson": 36,
+    "ml": "ഛായ",
+    "rom": "chhaaya",
+    "en": "reflection, shade",
+    "pos": "noun",
+    "audio_key": "chhaaya"
+  },
+  {
+    "id": "w222",
+    "lesson": 36,
+    "ml": "ജനൽ",
+    "rom": "janal",
+    "en": "window",
+    "pos": "noun",
+    "audio_key": "janal"
+  },
+  {
+    "id": "w223",
+    "lesson": 36,
+    "ml": "ജലം",
+    "rom": "jalam",
+    "en": "water",
+    "pos": "noun",
+    "audio_key": "jalam"
+  },
+  {
+    "id": "w224",
+    "lesson": 36,
+    "ml": "ഞാറ്",
+    "rom": "njaar",
+    "en": "rice seedling",
+    "pos": "noun",
+    "audio_key": "njaar"
+  },
+  {
+    "id": "w225",
+    "lesson": 36,
+    "ml": "ഞായർ",
+    "rom": "njaayar",
+    "en": "Sunday",
+    "pos": "noun",
+    "audio_key": "njaayar"
+  },
+  {
+    "id": "w226",
+    "lesson": 36,
+    "ml": "ഞാൻ",
+    "rom": "njaan",
+    "en": "I",
+    "pos": "pronoun",
+    "audio_key": "njaan"
+  },
+  {
+    "id": "w227",
+    "lesson": 36,
+    "ml": "ഞങ്ങൾ",
+    "rom": "njangal",
+    "en": "we",
+    "pos": "pronoun",
+    "audio_key": "njangal"
+  },
+  {
+    "id": "w228",
+    "lesson": 37,
+    "ml": "ഊഞ്ഞാൽ",
+    "rom": "oonjaal",
+    "en": "swing",
+    "pos": "noun",
+    "audio_key": "oonjaal"
+  },
+  {
+    "id": "w229",
+    "lesson": 37,
+    "ml": "മഞ്ഞ",
+    "rom": "manja",
+    "en": "yellow, turmeric",
+    "pos": "adjective",
+    "audio_key": "manja"
+  },
+  {
+    "id": "w230",
+    "lesson": 37,
+    "ml": "കഞ്ഞി",
+    "rom": "kanji",
+    "en": "rice gruel",
+    "pos": "noun",
+    "audio_key": "kanji"
+  },
+  {
+    "id": "w231",
+    "lesson": 37,
+    "ml": "കുഞ്ഞ്",
+    "rom": "kunj",
+    "en": "baby, chick",
+    "pos": "noun",
+    "audio_key": "kunj"
+  },
+  {
+    "id": "w232",
+    "lesson": 38,
+    "ml": "പീഠം",
+    "rom": "peedham",
+    "en": "stool, seat",
+    "pos": "noun",
+    "audio_key": "peedham"
+  },
+  {
+    "id": "w233",
+    "lesson": 38,
+    "ml": "ഡപ്പി",
+    "rom": "dappi",
+    "en": "tin box",
+    "pos": "noun",
+    "audio_key": "dappi"
+  },
+  {
+    "id": "w234",
+    "lesson": 38,
+    "ml": "പാഠം",
+    "rom": "paadham",
+    "en": "lesson",
+    "pos": "noun",
+    "audio_key": "paadham"
+  },
+  {
+    "id": "w235",
+    "lesson": 39,
+    "ml": "രഥം",
+    "rom": "ratham",
+    "en": "chariot",
+    "pos": "noun",
+    "audio_key": "ratham"
+  },
+  {
+    "id": "w236",
+    "lesson": 39,
+    "ml": "ഗദ",
+    "rom": "gada",
+    "en": "mace",
+    "pos": "noun",
+    "audio_key": "gada"
+  },
+  {
+    "id": "w237",
+    "lesson": 39,
+    "ml": "കഥ",
+    "rom": "katha",
+    "en": "story",
+    "pos": "noun",
+    "audio_key": "katha"
+  },
+  {
+    "id": "w238",
+    "lesson": 39,
+    "ml": "ദൈവം",
+    "rom": "daivam",
+    "en": "God",
+    "pos": "noun",
+    "audio_key": "daivam"
+  },
+  {
+    "id": "w239",
+    "lesson": 39,
+    "ml": "ധനം",
+    "rom": "dhanam",
+    "en": "wealth",
+    "pos": "noun",
+    "audio_key": "dhanam"
+  },
+  {
+    "id": "w240",
+    "lesson": 39,
+    "ml": "മധുരം",
+    "rom": "madhuram",
+    "en": "sweetness",
+    "pos": "noun",
+    "audio_key": "madhuram"
+  },
+  {
+    "id": "w241",
+    "lesson": 40,
+    "ml": "ബലൂൺ",
+    "rom": "baloon",
+    "en": "balloon",
+    "pos": "noun",
+    "audio_key": "baloon"
+  },
+  {
+    "id": "w242",
+    "lesson": 40,
+    "ml": "ഭരണി",
+    "rom": "bharani",
+    "en": "ceramic jar",
+    "pos": "noun",
+    "audio_key": "bharani"
+  },
+  {
+    "id": "w243",
+    "lesson": 40,
+    "ml": "ഫലം",
+    "rom": "phalam",
+    "en": "fruit, result",
+    "pos": "noun",
+    "audio_key": "phalam"
+  },
+  {
+    "id": "w244",
+    "lesson": 40,
+    "ml": "ഭയം",
+    "rom": "bhayam",
+    "en": "fear",
+    "pos": "noun",
+    "audio_key": "bhayam"
+  },
+  {
+    "id": "w245",
+    "lesson": 40,
+    "ml": "ഭൂമി",
+    "rom": "bhoomi",
+    "en": "earth",
+    "pos": "noun",
+    "audio_key": "bhoomi"
+  },
+  {
+    "id": "w246",
+    "lesson": 41,
+    "ml": "മേശ",
+    "rom": "meesha",
+    "en": "table",
+    "pos": "noun",
+    "audio_key": "meesha"
+  },
+  {
+    "id": "w247",
+    "lesson": 41,
+    "ml": "മഷിക്കുപ്പി",
+    "rom": "mashikkuppi",
+    "en": "ink bottle",
+    "pos": "noun",
+    "audio_key": "mashikkuppi"
+  },
+  {
+    "id": "w248",
+    "lesson": 41,
+    "ml": "ആശ",
+    "rom": "aasha",
+    "en": "wish, hope",
+    "pos": "noun",
+    "audio_key": "aasha"
+  },
+  {
+    "id": "w249",
+    "lesson": 41,
+    "ml": "മീശ",
+    "rom": "meesa",
+    "en": "moustache",
+    "pos": "noun",
+    "audio_key": "meesa"
+  },
+  {
+    "id": "w250",
+    "lesson": 41,
+    "ml": "പശു",
+    "rom": "pashu",
+    "en": "cow",
+    "pos": "noun",
+    "audio_key": "pashu"
+  },
+  {
+    "id": "w251",
+    "lesson": 41,
+    "ml": "ആകാശം",
+    "rom": "aakaasham",
+    "en": "sky",
+    "pos": "noun",
+    "audio_key": "aakaasham"
+  },
+  {
+    "id": "w252",
+    "lesson": 41,
+    "ml": "ഔഷധം",
+    "rom": "aushadham",
+    "en": "medicine",
+    "pos": "noun",
+    "audio_key": "aushadham"
+  },
+  {
+    "id": "w253",
+    "lesson": 42,
+    "ml": "സർപ്പം",
+    "rom": "sarppam",
+    "en": "serpent, snake",
+    "pos": "noun",
+    "audio_key": "sarppam"
+  },
+  {
+    "id": "w254",
+    "lesson": 42,
+    "ml": "സൈക്കിൾ",
+    "rom": "cycle",
+    "en": "bicycle",
+    "pos": "noun",
+    "audio_key": "cycle"
+  },
+  {
+    "id": "w255",
+    "lesson": 42,
+    "ml": "സിംഹം",
+    "rom": "simham",
+    "en": "lion",
+    "pos": "noun",
+    "audio_key": "simham"
+  },
+  {
+    "id": "w256",
+    "lesson": 42,
+    "ml": "ദിവസം",
+    "rom": "divasam",
+    "en": "day",
+    "pos": "noun",
+    "audio_key": "divasam"
+  },
+  {
+    "id": "w257",
+    "lesson": 42,
+    "ml": "മാസം",
+    "rom": "maasam",
+    "en": "month",
+    "pos": "noun",
+    "audio_key": "maasam"
+  },
+  {
+    "id": "w258",
+    "lesson": 42,
+    "ml": "വർഷം",
+    "rom": "varsham",
+    "en": "year, rain",
+    "pos": "noun",
+    "audio_key": "varsham"
+  },
+  {
+    "id": "w259",
+    "lesson": 43,
+    "ml": "ഋഷി",
+    "rom": "rushi",
+    "en": "sage",
+    "pos": "noun",
+    "audio_key": "rushi"
+  },
+  {
+    "id": "w260",
+    "lesson": 43,
+    "ml": "നൃത്തം",
+    "rom": "nruththam",
+    "en": "dance",
+    "pos": "noun",
+    "audio_key": "nruththam"
+  },
+  {
+    "id": "w261",
+    "lesson": 43,
+    "ml": "കൃഷി",
+    "rom": "krushi",
+    "en": "agriculture",
+    "pos": "noun",
+    "audio_key": "krushi"
+  },
+  {
+    "id": "w262",
+    "lesson": 43,
+    "ml": "മൃഗം",
+    "rom": "mrugam",
+    "en": "animal",
+    "pos": "noun",
+    "audio_key": "mrugam"
+  },
+  {
+    "id": "w263",
+    "lesson": 43,
+    "ml": "ഹൃദയം",
+    "rom": "hrudayam",
+    "en": "heart",
+    "pos": "noun",
+    "audio_key": "hrudayam"
+  },
+  {
+    "id": "w264",
+    "lesson": 44,
+    "ml": "ചിലങ്ക",
+    "rom": "chilanka",
+    "en": "anklet bells",
+    "pos": "noun",
+    "audio_key": "chilanka"
+  },
+  {
+    "id": "w265",
+    "lesson": 44,
+    "ml": "സഞ്ചി",
+    "rom": "sanji",
+    "en": "bag",
+    "pos": "noun",
+    "audio_key": "sanji"
+  },
+  {
+    "id": "w266",
+    "lesson": 44,
+    "ml": "ചെണ്ട",
+    "rom": "chenda",
+    "en": "chenda drum",
+    "pos": "noun",
+    "audio_key": "chenda"
+  },
+  {
+    "id": "w267",
+    "lesson": 44,
+    "ml": "പഞ്ചസാര",
+    "rom": "panjasaara",
+    "en": "sugar",
+    "pos": "noun",
+    "audio_key": "panjasaara"
+  },
+  {
+    "id": "w268",
+    "lesson": 44,
+    "ml": "രണ്ട്",
+    "rom": "rand",
+    "en": "two",
+    "pos": "number",
+    "audio_key": "rand"
+  },
+  {
+    "id": "w269",
+    "lesson": 45,
+    "ml": "പന്തം",
+    "rom": "pantham",
+    "en": "torch",
+    "pos": "noun",
+    "audio_key": "pantham"
+  },
+  {
+    "id": "w270",
+    "lesson": 45,
+    "ml": "പമ്പരം",
+    "rom": "pambaram",
+    "en": "spinning top",
+    "pos": "noun",
+    "audio_key": "pambaram"
+  },
+  {
+    "id": "w271",
+    "lesson": 45,
+    "ml": "പന്ത്",
+    "rom": "panth",
+    "en": "ball",
+    "pos": "noun",
+    "audio_key": "panth"
+  },
+  {
+    "id": "w272",
+    "lesson": 45,
+    "ml": "സന്തോഷം",
+    "rom": "santhoosham",
+    "en": "happiness",
+    "pos": "noun",
+    "audio_key": "santhoosham"
+  },
+  {
+    "id": "w273",
+    "lesson": 45,
+    "ml": "തുമ്പി",
+    "rom": "thumbi",
+    "en": "dragonfly",
+    "pos": "noun",
+    "audio_key": "thumbi"
+  },
+  {
+    "id": "w274",
+    "lesson": 46,
+    "ml": "ചക്രം",
+    "rom": "chakram",
+    "en": "wheel",
+    "pos": "noun",
+    "audio_key": "chakram"
+  },
+  {
+    "id": "w275",
+    "lesson": 46,
+    "ml": "സൂര്യൻ",
+    "rom": "sooryan",
+    "en": "sun",
+    "pos": "noun",
+    "audio_key": "sooryan"
+  },
+  {
+    "id": "w276",
+    "lesson": 46,
+    "ml": "ഗ്രാമം",
+    "rom": "graamam",
+    "en": "village",
+    "pos": "noun",
+    "audio_key": "graamam"
+  },
+  {
+    "id": "w277",
+    "lesson": 46,
+    "ml": "പ്രാവ്",
+    "rom": "praav",
+    "en": "pigeon",
+    "pos": "noun",
+    "audio_key": "praav"
+  },
+  {
+    "id": "w278",
+    "lesson": 46,
+    "ml": "ചിത്രം",
+    "rom": "chithram",
+    "en": "picture",
+    "pos": "noun",
+    "audio_key": "chithram"
+  },
+  {
+    "id": "w279",
+    "lesson": 46,
+    "ml": "സത്യം",
+    "rom": "sathyam",
+    "en": "truth",
+    "pos": "noun",
+    "audio_key": "sathyam"
+  },
+  {
+    "id": "w280",
+    "lesson": 47,
+    "ml": "പ്ലാവ്",
+    "rom": "plaav",
+    "en": "jackfruit tree",
+    "pos": "noun",
+    "audio_key": "plaav"
+  },
+  {
+    "id": "w281",
+    "lesson": 47,
+    "ml": "സ്വർണ്ണമാല",
+    "rom": "swarnnamaala",
+    "en": "gold necklace",
+    "pos": "noun",
+    "audio_key": "swarnnamaala"
+  },
+  {
+    "id": "w282",
+    "lesson": 47,
+    "ml": "ജ്വരം",
+    "rom": "jwaram",
+    "en": "fever",
+    "pos": "noun",
+    "audio_key": "jwaram"
+  },
+  {
+    "id": "w283",
+    "lesson": 47,
+    "ml": "സ്വരം",
+    "rom": "swaram",
+    "en": "voice, vowel",
+    "pos": "noun",
+    "audio_key": "swaram"
+  },
+  {
+    "id": "w284",
+    "lesson": 48,
+    "ml": "മദ്ദളം",
+    "rom": "maddalam",
+    "en": "maddalam drum",
+    "pos": "noun",
+    "audio_key": "maddalam"
+  },
+  {
+    "id": "w285",
+    "lesson": 48,
+    "ml": "പക്ഷി",
+    "rom": "pakshi",
+    "en": "bird",
+    "pos": "noun",
+    "audio_key": "pakshi"
+  },
+  {
+    "id": "w286",
+    "lesson": 48,
+    "ml": "നക്ഷത്രം",
+    "rom": "nakshathram",
+    "en": "star",
+    "pos": "noun",
+    "audio_key": "nakshathram"
+  },
+  {
+    "id": "w287",
+    "lesson": 49,
+    "ml": "പുസ്തകം",
+    "rom": "pusthakam",
+    "en": "book",
+    "pos": "noun",
+    "audio_key": "pusthakam"
+  },
+  {
+    "id": "w288",
+    "lesson": 49,
+    "ml": "രക്തം",
+    "rom": "raktham",
+    "en": "blood",
+    "pos": "noun",
+    "audio_key": "raktham"
+  },
+  {
+    "id": "w289",
+    "lesson": 49,
+    "ml": "ശക്തി",
+    "rom": "shakthi",
+    "en": "power, strength",
+    "pos": "noun",
+    "audio_key": "shakthi"
+  },
+  {
+    "id": "w290",
+    "lesson": 49,
+    "ml": "ഉത്സവം",
+    "rom": "uthsavam",
+    "en": "festival",
+    "pos": "noun",
+    "audio_key": "uthsavam"
+  },
+  {
+    "id": "w291",
+    "lesson": 49,
+    "ml": "പുഷ്പം",
+    "rom": "pushpam",
+    "en": "flower",
+    "pos": "noun",
+    "audio_key": "pushpam"
+  },
+  {
+    "id": "w292",
+    "lesson": 50,
+    "ml": "ചന്ദനം",
+    "rom": "chandanam",
+    "en": "sandalwood",
+    "pos": "noun",
+    "audio_key": "chandanam"
+  },
+  {
+    "id": "w293",
+    "lesson": 50,
+    "ml": "നന്ദി",
+    "rom": "nandi",
+    "en": "thank you, gratitude",
+    "pos": "noun",
+    "audio_key": "nandi"
+  },
+  {
+    "id": "w294",
+    "lesson": 50,
+    "ml": "ആനന്ദം",
+    "rom": "aanandam",
+    "en": "joy",
+    "pos": "noun",
+    "audio_key": "aanandam"
+  },
+  {
+    "id": "w295",
+    "lesson": 50,
+    "ml": "ജ്ഞാനം",
+    "rom": "jnaanam",
+    "en": "knowledge",
+    "pos": "noun",
+    "audio_key": "jnaanam"
+  },
+  {
+    "id": "w296",
+    "lesson": 51,
+    "ml": "ചന്ദ്രൻ",
+    "rom": "chandran",
+    "en": "moon",
+    "pos": "noun",
+    "audio_key": "chandran"
+  },
+  {
+    "id": "w297",
+    "lesson": 51,
+    "ml": "മന്ത്രം",
+    "rom": "manthram",
+    "en": "mantra",
+    "pos": "noun",
+    "audio_key": "manthram"
+  },
+  {
+    "id": "w298",
+    "lesson": 51,
+    "ml": "യന്ത്രം",
+    "rom": "yanthram",
+    "en": "machine",
+    "pos": "noun",
+    "audio_key": "yanthram"
+  },
+  {
+    "id": "w299",
+    "lesson": 51,
+    "ml": "മത്സ്യം",
+    "rom": "malthsyam",
+    "en": "fish",
+    "pos": "noun",
+    "audio_key": "malthsyam"
+  },
+  {
+    "id": "w300",
+    "lesson": 51,
+    "ml": "വസ്ത്രം",
+    "rom": "vasthram",
+    "en": "cloth, garment",
+    "pos": "noun",
+    "audio_key": "vasthram"
+  },
+  {
+    "id": "w301",
+    "lesson": 60,
+    "ml": "രാത്രി",
+    "rom": "raathri",
+    "en": "night",
+    "pos": "noun",
+    "audio_key": "raathri"
+  },
+  {
+    "id": "w302",
+    "lesson": 60,
+    "ml": "പകൽ",
+    "rom": "pakal",
+    "en": "daytime",
+    "pos": "noun",
+    "audio_key": "pakal"
+  },
+  {
+    "id": "w303",
+    "lesson": 61,
+    "ml": "നിലാവ്",
+    "rom": "nilaav",
+    "en": "moonlight",
+    "pos": "noun",
+    "audio_key": "nilaav"
+  },
+  {
+    "id": "w304",
+    "lesson": 62,
+    "ml": "ജീവികൾ",
+    "rom": "jeevikal",
+    "en": "living creatures",
+    "pos": "noun",
+    "audio_key": "jeevikal"
+  },
+  {
+    "id": "w305",
+    "lesson": 65,
+    "ml": "സസ്യങ്ങൾ",
+    "rom": "sasyangal",
+    "en": "plants",
+    "pos": "noun",
+    "audio_key": "sasyangal"
+  },
+  {
+    "id": "w306",
+    "lesson": 66,
+    "ml": "വായു",
+    "rom": "vaayu",
+    "en": "air",
+    "pos": "noun",
+    "audio_key": "vaayu"
+  },
+  {
+    "id": "w307",
+    "lesson": 67,
+    "ml": "ഭക്ഷണം",
+    "rom": "bhakshanam",
+    "en": "food",
+    "pos": "noun",
+    "audio_key": "bhakshanam"
+  }
 ]

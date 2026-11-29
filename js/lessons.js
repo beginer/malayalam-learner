@@ -73,6 +73,21 @@ function _letterGrid(letters) {
   return `<div class="letter-grid">${cards}</div>`;
 }
 
+// — Diacritic grid: tappable vowel signs & modifiers —
+function _diacriticGrid(signs) {
+  const cards = signs.map(char => {
+    const dd = Data.getDiacritic(char) || {};
+    const label = dd.romanization ? `+ ${dd.romanization}` : (dd.type || 'sign');
+    return `
+      <button class="letter-card diacritic-card" data-diacritic="${char}"
+              aria-label="Diacritic ${char}, ${label}">
+        <span class="lc-glyph ml-text">${char}</span>
+        <span class="lc-rom">${label}</span>
+      </button>`;
+  }).join('');
+  return `<div class="letter-grid">${cards}</div>`;
+}
+
 // — Word example cards —
 function _wordExamples(wordIds) {
   const cards = wordIds.map(id => {
@@ -95,16 +110,23 @@ function _wordExamples(wordIds) {
 
 // — Example sentence with tappable words —
 function _sentence(block) {
-  const mlWords  = block.ml.split(/\s+/);
-  const annotated = mlWords.map(word => {
-    const wordData = Data.getWordByMl(word);
+  const mlWords = block.ml.split(/\s+/);
+  const annotated = mlWords.map(raw => {
+    const clean = raw.replace(/[.,?!:;'"“”‘’—\-()]/g, '');
+    const wordData = Data.getWordByMl(clean);
     if (wordData) {
       return `<span class="sent-word ml-text interactive"
                     data-word-id="${wordData.id}"
                     role="button" tabindex="0"
-                    title="${wordData.en}">${word}</span>`;
+                    title="${wordData.en}">${raw}</span>`;
     }
-    return `<span class="sent-word ml-text">${word}</span>`;
+    if (/[\u0D00-\u0D7F]/.test(clean)) {
+      return `<span class="sent-word ml-text interactive"
+                    data-raw-word="${clean}"
+                    role="button" tabindex="0"
+                    title="Tap to break down">${raw}</span>`;
+    }
+    return `<span class="sent-word ml-text">${raw}</span>`;
   }).join(' ');
 
   return `

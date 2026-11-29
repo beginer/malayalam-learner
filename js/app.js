@@ -4,7 +4,7 @@
 
 import { loadLang } from './i18n.js';
 import { loadAll, getLesson, getAllLessons, getWordById } from './data.js';
-import { init as initPopover, openWord, openLetter } from './popover.js';
+import { init as initPopover, openWord, openLetter, openDiacritic, openBreakdown } from './popover.js';
 import { renderLesson } from './lessons.js';
 
 let _currentId = 1;
@@ -60,13 +60,13 @@ function _setupNavigation() {
 }
 
 function _setupDots() {
-  const dots = document.getElementById('lesson-dots');
-  dots.innerHTML = getAllLessons().map(l =>
-    `<button class="dot" data-lesson-id="${l.id}" aria-label="Lesson ${l.id}" title="${l.title}"></button>`
+  const select = document.getElementById('lesson-select');
+  if (!select) return;
+  select.innerHTML = getAllLessons().map(l =>
+    `<option value="${l.id}">Lesson ${l.id} (p.${l.page})</option>`
   ).join('');
-  dots.addEventListener('click', e => {
-    const btn = e.target.closest('.dot');
-    if (btn) _navigateTo(parseInt(btn.dataset.lessonId, 10));
+  select.addEventListener('change', e => {
+    _navigateTo(parseInt(e.target.value, 10));
   });
 }
 
@@ -81,10 +81,9 @@ function _navigateTo(id) {
   document.getElementById('lesson-title').textContent   = lesson.title;
   document.getElementById('lesson-counter').textContent = `${id} / ${_totalLessons}`;
 
-  // Dots
-  document.querySelectorAll('.dot').forEach(d => {
-    d.classList.toggle('dot--active', +d.dataset.lessonId === id);
-  });
+  // Picker
+  const select = document.getElementById('lesson-select');
+  if (select) select.value = String(id);
 
   // Render content
   const container = document.getElementById('lesson-content');
@@ -128,6 +127,20 @@ function _handleInteraction(target) {
   const letterCard = target.closest('[data-letter]');
   if (letterCard) {
     openLetter(letterCard.dataset.letter);
+    return;
+  }
+
+  // Diacritic card
+  const diacriticCard = target.closest('[data-diacritic]');
+  if (diacriticCard) {
+    openDiacritic(diacriticCard.dataset.diacritic);
+    return;
+  }
+
+  // Sentence word without vocabulary entry -> break down
+  const rawWord = target.closest('[data-raw-word]');
+  if (rawWord) {
+    openBreakdown(rawWord.dataset.rawWord);
     return;
   }
 }
