@@ -3,9 +3,10 @@
 // ============================================================
 
 import { loadLang } from './i18n.js';
-import { loadAll, getLesson, getAllLessons, getWordById } from './data.js';
+import { loadAll, getLesson, getAllLessons, getWordById, getLetter } from './data.js';
 import { init as initPopover, openWord, openLetter, openDiacritic, openBreakdown } from './popover.js';
 import { renderLesson } from './lessons.js';
+import * as Audio from './audio.js';
 
 let _currentId = 1;
 let _totalLessons = 0;
@@ -115,32 +116,84 @@ function _setupEventDelegation() {
   });
 }
 
-function _handleInteraction(target) {
-  // Word card (whole card or any child)
-  const wordCard = target.closest('[data-word-id]');
-  if (wordCard) {
-    const word = getWordById(wordCard.dataset.wordId);
-    if (word) { openWord(word); return; }
-  }
+function _flashPlaying(el) {
+  el.classList.remove('is-playing');
+  void el.offsetWidth;
+  el.classList.add('is-playing');
+  setTimeout(() => el.classList.remove('is-playing'), 500);
+}
 
-  // Letter card
-  const letterCard = target.closest('[data-letter]');
-  if (letterCard) {
-    openLetter(letterCard.dataset.letter);
+function _showSentencePeek(sentEl, { ml, rom, en, wordId, rawWord }) {
+  const box = sentEl.closest('.lb-sentence');
+  const peek = box && box.querySelector('.sent-peek');
+  if (!peek) return;
+  const infoAttr = wordId ? `data-info-word="${wordId}"` : `data-info-raw="${rawWord}"`;
+  const summary = rom ? `<span class="sp-rom">${rom}</span> — <span class="sp-en">${en}</span>` : `<span class="sp-en">Tap Details to break down letters</span>`;
+  peek.innerHTML = `
+    <span class="sp-ml ml-text">${ml}</span>
+    <span class="sp-meta">${summary}</span>
+    <button type="button" class="sp-btn" ${infoAttr}>ⓘ Details</button>`;
+  peek.hidden = false;
+}
+
+function _handleInteraction(target) {
+  // 1. Explicit info/details button -> open popover
+  const infoLetter = target.closest('[data-info-letter]');
+  if (infoLetter) {
+    openLetter(infoLetter.dataset.infoLetter);
     return;
   }
 
-  // Diacritic card
+  const infoWord = target.closest('[data-info-word]');
+  if (infoWord) {
+    const word = getWordById(infoWord.dataset.infoWord);
+    if (word) { openWord(word); return; }
+  }
+
+  const infoRaw = target.closest('[data-info-raw]');
+  if (infoRaw) {
+    openBreakdown(infoRaw.dataset.infoRaw);
+    return;
+  }
+
+  // 2. Diacritic card (explanation-focused) -> open popover
   const diacriticCard = target.closest('[data-diacritic]');
   if (diacriticCard) {
     openDiacritic(diacriticCard.dataset.diacritic);
     return;
   }
 
-  // Sentence word without vocabulary entry -> break down
+  // 3. Word card or sentence word -> immediate audio playback
+  const wordEl = target.closest('[data-word-id]');
+  if (wordEl) {
+    const word = getWordById(wordEl.dataset.wordId);
+    if (word) {
+      Audio.play(`words/${word.audio_key || word.rom}`, word.ml);
+      _flashPlaying(wordEl);
+      if (wordEl.classList.contains('sent-word')) {
+        _showSentencePeek(wordEl, { ml: word.ml, rom: word.rom, en: word.en, wordId: word.id });
+      }
+      return;
+    }
+  }
+
+  // 4. Letter card -> immediate audio playback
+  const letterCard = target.closest('[data-letter]');
+  if (letterCard) {
+    const ch = letterCard.dataset.letter;
+    const ld = getLetter(ch);
+    Audio.play(ld && ld.audio_key ? `letters/${ld.audio_key}` : null, ch);
+    _flashPlaying(letterCard);
+    return;
+  }
+
+  // 5. Sentence word without vocabulary entry -> immediate TTS + peek bar
   const rawWord = target.closest('[data-raw-word]');
   if (rawWord) {
-    openBreakdown(rawWord.dataset.rawWord);
+    const ml = rawWord.dataset.rawWord;
+    Audio.play(null, ml);
+    _flashPlaying(rawWord);
+    _showSentencePeek(rawWord, { ml, rawWord: ml });
     return;
   }
 }

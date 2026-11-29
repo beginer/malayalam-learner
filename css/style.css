@@ -270,6 +270,7 @@ button:focus-visible {
 }
 
 .letter-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -280,10 +281,72 @@ button:focus-visible {
   border: 2px solid var(--clr-border);
   border-radius: var(--r-md);
   min-height: 110px;
+  cursor: pointer;
   box-shadow: 0 2px 8px rgba(0,0,0,.05);
   transition: all var(--dur-fast) var(--ease-out);
   -webkit-tap-highlight-color: transparent;
 }
+
+.card-info-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--clr-brand-light);
+  background: var(--clr-brand-soft);
+  transition: background var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.card-info-btn:hover, .card-info-btn:focus-visible {
+  background: var(--clr-brand);
+  color: #fff;
+  transform: scale(1.06);
+}
+.card-info-btn--word {
+  position: static;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.is-playing {
+  border-color: var(--clr-brand) !important;
+  background: var(--clr-brand-soft) !important;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.22) !important;
+}
+
+.sent-peek {
+  margin-top: var(--sp-sm);
+  padding: var(--sp-xs) var(--sp-sm);
+  border-radius: var(--r-sm);
+  background: var(--clr-bg);
+  border: 1px solid var(--clr-border);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  font-size: 0.85rem;
+}
+.sent-peek[hidden] { display: none; }
+.sp-ml   { font-size: 1.1rem; color: var(--clr-brand); font-weight: 600; }
+.sp-meta { flex: 1; color: var(--clr-text-2); min-width: 140px; }
+.sp-rom  { font-style: italic; color: var(--clr-text); }
+.sp-btn  {
+  padding: 6px 10px;
+  border-radius: var(--r-pill);
+  background: var(--clr-brand-soft);
+  color: var(--clr-brand);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.sp-btn:hover { background: var(--clr-brand); color: #fff; }
 .letter-card:hover, .letter-card:focus-visible {
   border-color: var(--clr-brand);
   box-shadow: 0 6px 20px rgba(91,33,182,.18);

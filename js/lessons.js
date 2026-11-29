@@ -59,16 +59,18 @@ function _renderBlock(block) {
   return el;
 }
 
-// — Letter grid: big tappable cards —
+// — Letter grid: tap card for instant audio, ⓘ for details —
 function _letterGrid(letters) {
   const cards = letters.map(char => {
     const ld = Data.getLetter(char) || {};
     return `
-      <button class="letter-card" data-letter="${char}"
-              aria-label="${char}, romanised as ${ld.romanization || ''}">
+      <div class="letter-card" role="button" tabindex="0" data-letter="${char}"
+           aria-label="Hear ${char}, romanised as ${ld.romanization || ''}">
+        <button type="button" class="card-info-btn" data-info-letter="${char}"
+                aria-label="Details for ${char}" title="Details">ⓘ</button>
         <span class="lc-glyph ml-text">${char}</span>
         <span class="lc-rom">${ld.romanization || ''}</span>
-      </button>`;
+      </div>`;
   }).join('');
   return `<div class="letter-grid">${cards}</div>`;
 }
@@ -88,7 +90,7 @@ function _diacriticGrid(signs) {
   return `<div class="letter-grid">${cards}</div>`;
 }
 
-// — Word example cards —
+// — Word example cards: tap card for instant audio, ⓘ for details —
 function _wordExamples(wordIds) {
   const cards = wordIds.map(id => {
     const w = Data.getWordById(id);
@@ -96,13 +98,14 @@ function _wordExamples(wordIds) {
     return `
       <div class="word-card" role="button" tabindex="0"
            data-word-id="${w.id}"
-           aria-label="${w.ml}, ${w.en}">
+           aria-label="Hear ${w.ml}, ${w.en}">
         <span class="wc-ml ml-text">${w.ml}</span>
         <div class="wc-info">
           <span class="wc-rom">${w.rom}</span>
           <span class="wc-en">${w.en}</span>
         </div>
-        <span class="wc-arrow">›</span>
+        <button type="button" class="card-info-btn card-info-btn--word" data-info-word="${w.id}"
+                aria-label="Details and breakdown for ${w.ml}" title="Details &amp; breakdown">ⓘ</button>
       </div>`;
   }).join('');
   return `<div class="word-examples">${cards}</div>`;
@@ -134,5 +137,6 @@ function _sentence(block) {
       <div class="sent-ml">${annotated}</div>
       <div class="sent-rom">${block.rom}</div>
       <div class="sent-en">${block.en}</div>
+      <div class="sent-peek" hidden></div>
     </div>`;
 }
