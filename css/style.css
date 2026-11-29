@@ -1,0 +1,751 @@
+/* ============================================================
+   Malayalam Learner — Mobile-first Stylesheet
+   Design tokens → layout → components → popover → utility
+   ============================================================ */
+
+/* ——— 1. Design Tokens ——————————————————————————————————————— */
+:root {
+  /* Colours */
+  --clr-brand:        #5B21B6;   /* deep violet */
+  --clr-brand-dark:   #4C1D95;
+  --clr-brand-light:  #7C3AED;
+  --clr-brand-soft:   #EDE9FE;
+  --clr-accent:       #DB2777;   /* pink accent */
+  --clr-surface:      #FFFFFF;
+  --clr-bg:           #F5F3FF;   /* very light violet tint */
+  --clr-text:         #1E1B4B;
+  --clr-text-2:       #6B7280;
+  --clr-border:       #DDD6FE;
+  --clr-word-dot:     #7C3AED;
+
+  /* Fonts */
+  --font-ui:  'Inter', system-ui, -apple-system, sans-serif;
+  --font-ml:  'Noto Sans Malayalam', 'Noto Sans', serif;
+
+  /* Spacing scale */
+  --sp-xs:  0.25rem;
+  --sp-sm:  0.5rem;
+  --sp-md:  1rem;
+  --sp-lg:  1.5rem;
+  --sp-xl:  2rem;
+
+  /* Radii */
+  --r-sm:   8px;
+  --r-md:   12px;
+  --r-lg:   20px;
+  --r-pill: 100px;
+
+  /* Layout */
+  --header-h:    56px;
+  --titlebar-h:  48px;
+  --bottomnav-h: 64px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-mid:  320ms;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --clr-brand:       #7C3AED;
+    --clr-brand-dark:  #6D28D9;
+    --clr-brand-light: #8B5CF6;
+    --clr-brand-soft:  #1E1B4B;
+    --clr-surface:     #1E1035;
+    --clr-bg:          #120C2A;
+    --clr-text:        #EDE9FE;
+    --clr-text-2:      #A78BFA;
+    --clr-border:      #2E2065;
+    --clr-word-dot:    #A78BFA;
+  }
+}
+
+
+/* ——— 2. Reset & Base ————————————————————————————————————————— */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--clr-text);
+  background: var(--clr-bg);
+  line-height: 1.6;
+  min-height: 100dvh;
+  overscroll-behavior: none;
+}
+
+button {
+  font-family: var(--font-ui);
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--clr-brand-light);
+  outline-offset: 2px;
+}
+
+
+/* ——— 3. App Shell ———————————————————————————————————————————— */
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+
+/* ——— 4. Header ——————————————————————————————————————————————— */
+#app-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  height: var(--header-h);
+  background: var(--clr-brand);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--sp-md);
+  box-shadow: 0 2px 12px rgba(0,0,0,.2);
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-sm);
+}
+.brand-icon  { font-size: 1.5rem; }
+.brand-name  { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.01em; }
+
+.lesson-counter {
+  font-size: 0.8rem;
+  font-weight: 500;
+  opacity: 0.85;
+  background: rgba(255,255,255,0.15);
+  padding: var(--sp-xs) var(--sp-sm);
+  border-radius: var(--r-pill);
+}
+
+
+/* ——— 5. Lesson title bar ———————————————————————————————————— */
+#lesson-titlebar {
+  position: sticky;
+  top: var(--header-h);
+  z-index: 199;
+  min-height: var(--titlebar-h);
+  background: var(--clr-brand-dark);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  padding: var(--sp-sm) var(--sp-md);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.lesson-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+
+/* ——— 6. Main lesson content ————————————————————————————————— */
+.lesson-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--sp-md);
+  padding-bottom: calc(var(--bottomnav-h) + var(--sp-lg));
+}
+
+/* Lesson block spacing */
+.lb { margin-bottom: var(--sp-lg); }
+.lb:last-child { margin-bottom: 0; }
+
+
+/* ——— 7. Bottom navigation ——————————————————————————————————— */
+#bottom-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 200;
+  height: var(--bottomnav-h);
+  background: var(--clr-surface);
+  border-top: 1px solid var(--clr-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--sp-md);
+  gap: var(--sp-sm);
+  box-shadow: 0 -4px 16px rgba(0,0,0,.06);
+}
+
+.nav-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 var(--sp-md);
+  height: 44px;
+  background: var(--clr-brand);
+  color: #fff;
+  border-radius: var(--r-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background var(--dur-fast) ease, opacity var(--dur-fast) ease;
+  min-width: 100px;
+  justify-content: center;
+}
+.nav-btn:hover  { background: var(--clr-brand-light); }
+.nav-btn:active { opacity: 0.85; }
+.nav-btn:disabled {
+  background: var(--clr-border);
+  color: var(--clr-text-2);
+  cursor: not-allowed;
+}
+
+.lesson-dots {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--clr-border);
+  transition: all var(--dur-fast) ease;
+}
+.dot--active {
+  width: 20px;
+  border-radius: 4px;
+  background: var(--clr-brand);
+}
+
+
+/* ——— 8. Intro block ————————————————————————————————————————— */
+.lb-intro {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--clr-text-2);
+  padding: var(--sp-md);
+  background: var(--clr-surface);
+  border-left: 3px solid var(--clr-brand-light);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+}
+
+.lb-heading {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-text-2);
+  margin-bottom: var(--sp-sm);
+}
+
+
+/* ——— 9. Letter grid ————————————————————————————————————————— */
+.letter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: var(--sp-md);
+}
+
+.letter-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-xs);
+  padding: var(--sp-lg) var(--sp-sm);
+  background: var(--clr-surface);
+  border: 2px solid var(--clr-border);
+  border-radius: var(--r-md);
+  min-height: 110px;
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  transition: all var(--dur-fast) var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.letter-card:hover, .letter-card:focus-visible {
+  border-color: var(--clr-brand);
+  box-shadow: 0 6px 20px rgba(91,33,182,.18);
+  transform: translateY(-3px);
+}
+.letter-card:active { transform: translateY(-1px); }
+
+.lc-glyph {
+  font-size: 3rem;
+  line-height: 1;
+  color: var(--clr-brand);
+}
+.lc-rom {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--clr-text-2);
+  letter-spacing: 0.03em;
+}
+
+
+/* ——— 10. Word example cards ————————————————————————————————— */
+.word-examples {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-sm);
+}
+
+.word-card {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-md);
+  padding: var(--sp-md);
+  background: var(--clr-surface);
+  border: 2px solid var(--clr-border);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: all var(--dur-fast) var(--ease-out);
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+  -webkit-tap-highlight-color: transparent;
+}
+.word-card:hover, .word-card:focus-visible {
+  border-color: var(--clr-brand);
+  box-shadow: 0 6px 20px rgba(91,33,182,.14);
+}
+
+.wc-ml {
+  font-size: 2rem;
+  color: var(--clr-brand);
+  font-weight: 400;
+  min-width: 72px;
+  line-height: 1.2;
+}
+.wc-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+.wc-rom  { font-size: 0.85rem; color: var(--clr-text-2); font-style: italic; }
+.wc-en   { font-size: 0.95rem; font-weight: 500; color: var(--clr-text); }
+.wc-arrow {
+  font-size: 1.25rem;
+  color: var(--clr-brand-light);
+  flex-shrink: 0;
+}
+
+
+/* ——— 11. Example sentence ——————————————————————————————————— */
+.lb-sentence {
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-md);
+  padding: var(--sp-md);
+  box-shadow: 0 1px 4px rgba(0,0,0,.04);
+}
+
+.sent-ml {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: var(--clr-text);
+  margin-bottom: var(--sp-xs);
+}
+.sent-word { display: inline; }
+.sent-word.interactive {
+  cursor: pointer;
+  color: var(--clr-brand);
+  border-bottom: 2px dotted var(--clr-brand-light);
+  padding: 1px 2px;
+  border-radius: 2px;
+  transition: background var(--dur-fast) ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.sent-word.interactive:hover  { background: var(--clr-brand-soft); }
+.sent-rom  { font-size: 0.875rem; color: var(--clr-text-2); font-style: italic; margin-bottom: 2px; }
+.sent-en   { font-size: 0.85rem;  color: var(--clr-text-2); }
+
+
+/* ——— 12. Malayalam text class ——————————————————————————————— */
+.ml-text { font-family: var(--font-ml); }
+
+
+/* ——— 13. Popover overlay ———————————————————————————————————— */
+#popover-overlay {
+  display: none;          /* hidden by default */
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+  align-items: flex-end;
+  justify-content: center;
+}
+#popover-overlay.active { display: flex; }
+
+@keyframes overlay-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+#popover-overlay.active { animation: overlay-in var(--dur-fast) ease; }
+
+
+/* ——— 14. Popover panel (bottom sheet) ——————————————————————— */
+#popover-panel {
+  background: var(--clr-surface);
+  border-radius: 24px 24px 0 0;
+  width: 100%;
+  max-width: 640px;
+  max-height: 88dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: var(--sp-sm) var(--sp-lg) calc(var(--sp-xl) + env(safe-area-inset-bottom));
+  transform: translateY(100%);
+  transition: transform var(--dur-mid) var(--ease-out);
+}
+#popover-panel.active { transform: translateY(0); }
+
+/* Panel chrome */
+#popover-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--sp-md);
+  min-height: 36px;
+  gap: var(--sp-sm);
+}
+
+.drag-handle {
+  width: 36px;
+  height: 4px;
+  background: var(--clr-border);
+  border-radius: 2px;
+  margin: 0 auto;
+  flex-shrink: 0;
+}
+
+.popover-back {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--clr-brand);
+  padding: var(--sp-xs) 0;
+  min-width: 60px;
+}
+
+.popover-close {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--clr-bg);
+  border-radius: 50%;
+  font-size: 0.875rem;
+  color: var(--clr-text-2);
+  margin-left: auto;
+  flex-shrink: 0;
+  transition: background var(--dur-fast) ease;
+}
+.popover-close:hover { background: var(--clr-border); }
+
+/* Optional pill label above the main character */
+.pv-pill-label {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--clr-brand);
+  background: var(--clr-brand-soft);
+  padding: 2px 10px;
+  border-radius: var(--r-pill);
+  margin-bottom: var(--sp-sm);
+}
+
+/* Main displayed character */
+.pv-main-char {
+  font-size: 4rem;
+  line-height: 1;
+  color: var(--clr-brand);
+  text-align: center;
+  margin-bottom: var(--sp-xs);
+}
+.pv-main-char.large { font-size: 5.5rem; }
+
+.pv-romanization {
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  margin-bottom: 4px;
+}
+
+.pv-meaning {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--clr-text-2);
+  margin-bottom: 4px;
+}
+
+.pv-pos {
+  text-align: center;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-text-2);
+  margin-bottom: var(--sp-md);
+}
+
+.pv-phoneme {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--clr-text);
+  margin-bottom: 6px;
+}
+
+.pv-description {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--clr-text-2);
+  line-height: 1.65;
+}
+
+
+/* ——— 15. Popover action buttons ————————————————————————————— */
+.pv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  justify-content: center;
+  margin: var(--sp-md) 0;
+}
+
+.pill-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 var(--sp-lg);
+  height: 46px;
+  border-radius: var(--r-pill);
+  font-size: 0.925rem;
+  font-weight: 500;
+  transition: all var(--dur-fast) ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.pill-btn.primary {
+  background: var(--clr-brand);
+  color: #fff;
+}
+.pill-btn.primary:hover  { background: var(--clr-brand-light); }
+.pill-btn.secondary {
+  background: var(--clr-brand-soft);
+  color: var(--clr-brand);
+  border: 2px solid var(--clr-border);
+}
+.pill-btn.secondary:hover { background: var(--clr-border); }
+
+
+/* ——— 16. Popover example (letter view) ————————————————————— */
+.pv-example {
+  margin-top: var(--sp-md);
+  padding-top: var(--sp-md);
+  border-top: 1px solid var(--clr-border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--sp-sm);
+  justify-content: center;
+}
+.ex-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--clr-text-2); }
+.ex-word  { font-size: 1.75rem; color: var(--clr-brand); line-height: 1; }
+.ex-rom   { font-size: 0.9rem; color: var(--clr-text-2); font-style: italic; }
+.ex-en    { font-size: 0.9rem; color: var(--clr-text-2); }
+
+
+/* ——— 17. Diacritic example box ————————————————————————————— */
+.diac-box {
+  margin: var(--sp-md) 0;
+  padding: var(--sp-md);
+  background: var(--clr-bg);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-md);
+}
+
+.diac-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-md);
+}
+.ml-row { margin-bottom: 6px; }
+
+.diac-char {
+  font-size: 2.25rem;
+  color: var(--clr-brand);
+  line-height: 1;
+  min-width: 2rem;
+  text-align: center;
+}
+.diac-char.highlight {
+  background: var(--clr-brand-soft);
+  padding: 2px 6px;
+  border-radius: var(--r-sm);
+}
+.diac-char.result {
+  font-size: 2.75rem;
+  font-weight: 600;
+}
+.diac-op   { font-size: 1.2rem; color: var(--clr-text-2); }
+.rom-row   { font-size: 0.9rem; color: var(--clr-text-2); }
+.diac-note { font-size: 0.9rem; color: var(--clr-text-2); text-align: center; }
+
+
+/* ——— 18. Breakdown view ————————————————————————————————————— */
+.pv-bd-word {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: var(--sp-xs);
+}
+.pv-bd-rom {
+  font-size: 1rem;
+  color: var(--clr-text-2);
+  margin-left: var(--sp-sm);
+}
+.pv-bd-label {
+  text-align: center;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-text-2);
+  margin-bottom: var(--sp-md);
+}
+.pv-bd-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  justify-content: center;
+  margin-bottom: var(--sp-sm);
+}
+
+.bd-chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--sp-sm) var(--sp-md);
+  background: var(--clr-bg);
+  border: 2px solid var(--clr-brand-light);
+  border-radius: var(--r-md);
+  min-width: 64px;
+  transition: all var(--dur-fast) ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.bd-chip:hover, .bd-chip:focus-visible {
+  background: var(--clr-brand-soft);
+  border-color: var(--clr-brand);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(91,33,182,.2);
+}
+
+.chip-ml { font-size: 2.25rem; color: var(--clr-brand); line-height: 1.1; }
+
+.pv-bd-hint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--clr-text-2);
+  font-style: italic;
+}
+
+
+/* ——— 19. Akshara detail view ———————————————————————————————— */
+.pv-ak-label {
+  text-align: center;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-text-2);
+  margin: var(--sp-md) 0 var(--sp-sm);
+}
+
+.pv-ak-parts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--sp-sm);
+  margin-bottom: var(--sp-md);
+}
+
+.ak-comp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: var(--sp-sm) var(--sp-md);
+  border-radius: var(--r-md);
+  border: 2px solid var(--clr-border);
+  background: var(--clr-bg);
+  min-width: 56px;
+  transition: all var(--dur-fast) ease;
+}
+.ak-comp:hover, .ak-comp:focus-visible {
+  border-color: var(--clr-brand);
+  background: var(--clr-brand-soft);
+}
+.ak-comp .ml-text  { font-size: 2rem; color: var(--clr-brand); line-height: 1; }
+.comp-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--clr-text-2); }
+
+.ak-comp--virama { border-style: dashed; opacity: 0.75; }
+.ak-comp--sign   { border-color: var(--clr-accent); }
+.ak-comp--sign .ml-text { color: var(--clr-accent); }
+
+.ak-sep { font-size: 1.1rem; color: var(--clr-text-2); line-height: 1; }
+
+
+/* ——— 20. Error / empty state ———————————————————————————————— */
+.error-msg {
+  margin: var(--sp-xl) var(--sp-md);
+  padding: var(--sp-lg);
+  background: var(--clr-surface);
+  border: 2px dashed var(--clr-border);
+  border-radius: var(--r-md);
+  text-align: center;
+  color: var(--clr-text-2);
+  line-height: 1.8;
+}
+.error-msg code {
+  background: var(--clr-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+
+/* ——— 21. Utility ———————————————————————————————————————————— */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ——— 22. Responsive tweaks ————————————————————————————————— */
+@media (min-width: 480px) {
+  .letter-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+  .pv-main-char      { font-size: 5rem; }
+  .pv-main-char.large{ font-size: 7rem; }
+  .chip-ml           { font-size: 2.75rem; }
+}
+
+@media (min-width: 640px) {
+  #app-header, #lesson-titlebar, #bottom-nav, #popover-panel {
+    max-width: 640px;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "app": {
+    "name": "Learn Malayalam",
+    "tagline": "Learn Malayalam, one word at a time"
+  },
+  "nav": {
+    "previous": "Previous",
+    "next": "Next",
+    "lesson": "Lesson",
+    "back": "← Back"
+  },
+  "popover": {
+    "hear": "Hear it",
+    "breakdown": "Break it down",
+    "breakdown_label": "Letter breakdown",
+    "breakdown_hint": "Tap a part to learn more about it",
+    "akshara_components": "Components",
+    "example": "Example",
+    "vowel_sign": "Vowel sign",
+    "virama": "Virama (joiner)",
+    "anusvara": "Anusvara",
+    "visarga": "Visarga",
+    "consonant": "Consonant",
+    "vowel": "Vowel",
+    "close": "Close",
+    "pos": {
+      "noun": "noun",
+      "verb": "verb",
+      "adjective": "adjective",
+      "adverb": "adverb",
+      "number": "number",
+      "pronoun": "pronoun"
+    }
+  },
+  "lesson": {
+    "letters_in_this_lesson": "Letters introduced",
+    "words": "Vocabulary",
+    "example_sentence": "Example sentence",
+    "tap_to_learn": "Tap any letter or word to learn more"
+  },
+  "audio": {
+    "not_supported": "Audio not available on this device",
+    "approximate_note": "Pronunciation is an approximate guide"
+  }
+}

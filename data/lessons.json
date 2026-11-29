@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "title": "Lesson 1 (പാഠം 1): പ & റ — പറ",
+    "subtitle": "Your first two consonants and first word",
+    "page": 1,
+    "letters_introduced": ["പ", "റ"],
+    "content": [
+      {
+        "type": "intro",
+        "text": "The 1981 Kerala Reader starts not with the alphabet in order, but with two simple consonants you can immediately combine into a real word: പ (pa) and റ (rra). Every consonant carries an inherent short 'a' sound."
+      },
+      {
+        "type": "section_heading",
+        "text": "Letters in this lesson"
+      },
+      {
+        "type": "letter_grid",
+        "letters": ["പ", "റ"]
+      },
+      {
+        "type": "section_heading",
+        "text": "Word from Page 1"
+      },
+      {
+        "type": "word_examples",
+        "word_ids": ["w001"]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Lesson 2 (പാഠം 2): ന — പന",
+    "subtitle": "Adding 'na' to build a new word",
+    "page": 2,
+    "letters_introduced": ["ന"],
+    "content": [
+      {
+        "type": "intro",
+        "text": "Page 2 introduces ന (na), a soft dental 'n'. Combining പ (pa) + ന (na) gives പന (pana), the palmyra palm tree pictured in the textbook."
+      },
+      {
+        "type": "section_heading",
+        "text": "Letter grid (Page 2)"
+      },
+      {
+        "type": "letter_grid",
+        "letters": ["റ", "പ", "ന"]
+      },
+      {
+        "type": "section_heading",
+        "text": "Words on Page 2"
+      },
+      {
+        "type": "word_examples",
+        "word_ids": ["w001", "w002"]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Lesson 3 (പാഠം 3): ത — തറ",
+    "subtitle": "Adding 'tha' and reading four words",
+    "page": 3,
+    "letters_introduced": ["ത"],
+    "content": [
+      {
+        "type": "intro",
+        "text": "Page 3 introduces ത (tha) — a soft dental 't' pronounced with your tongue against the back of your upper teeth. With just four letters, you can already read four everyday Malayalam words!"
+      },
+      {
+        "type": "section_heading",
+        "text": "Letter grid (Page 3)"
+      },
+      {
+        "type": "letter_grid",
+        "letters": ["റ", "പ", "ന", "ത"]
+      },
+      {
+        "type": "section_heading",
+        "text": "Words on Page 3"
+      },
+      {
+        "type": "word_examples",
+        "word_ids": ["w001", "w003", "w002", "w004"]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Lesson 4 (പാഠം 4): ല — തല",
+    "subtitle": "Adding 'la'",
+    "page": 4,
+    "letters_introduced": ["ല"],
+    "content": [
+      {
+        "type": "intro",
+        "text": "Page 4 introduces ല (la), a clear 'l' sound like in 'love'. Combined with ത (tha), it forms തല (thala — head), and with പ (pa), it forms പല (pala — many)."
+      },
+      {
+        "type": "section_heading",
+        "text": "Letter grid (Page 4)"
+      },
+      {
+        "type": "letter_grid",
+        "letters": ["റ", "ന", "ത", "പ", "ല"]
+      },
+      {
+        "type": "section_heading",
+        "text": "Words on Page 4"
+      },
+      {
+        "type": "word_examples",
+        "word_ids": ["w002", "w006", "w003", "w005"]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Lesson 5 (പാഠം 5): വ — വല",
+    "subtitle": "Adding 'va' and reading 3-letter words",
+    "page": 5,
+    "letters_introduced": ["വ"],
+    "content": [
+      {
+        "type": "intro",
+        "text": "Page 5 introduces വ (va) — notice how its left loop resembles പ (pa), but with an extra curl! You now know 6 letters and can read 3-letter words like പറവ (parava — bird)."
+      },
+      {
+        "type": "section_heading",
+        "text": "Letter grid (Page 5)"
+      },
+      {
+        "type": "letter_grid",
+        "letters": ["റ", "വ", "പ", "ന", "ത", "ല"]
+      },
+      {
+        "type": "section_heading",
+        "text": "Words on Page 5"
+      },
+      {
+        "type": "word_examples",
+        "word_ids": ["w005", "w007", "w006", "w008", "w009"]
+      }
+    ]
+  }
+]

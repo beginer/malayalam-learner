@@ -1,0 +1,119 @@
+{
+  "ാ": {
+    "type": "vowel_sign", "base_vowel": "ആ", "romanization": "aa",
+    "phoneme_description": "Adds the long 'aa' sound to a consonant — like 'a' in father.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കാ", "example_combined_rom": "kaa",
+    "audio_key": "diac_aa"
+  },
+  "ി": {
+    "type": "vowel_sign", "base_vowel": "ഇ", "romanization": "i",
+    "phoneme_description": "Adds the short 'i' sound to a consonant — like 'i' in sit.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കി", "example_combined_rom": "ki",
+    "audio_key": "diac_i"
+  },
+  "ീ": {
+    "type": "vowel_sign", "base_vowel": "ഈ", "romanization": "ii",
+    "phoneme_description": "Adds the long 'ii' sound to a consonant — like 'ee' in see, held longer.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കീ", "example_combined_rom": "kii",
+    "audio_key": "diac_ii"
+  },
+  "ു": {
+    "type": "vowel_sign", "base_vowel": "ഉ", "romanization": "u",
+    "phoneme_description": "Adds the short 'u' sound to a consonant — like 'u' in put.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കു", "example_combined_rom": "ku",
+    "audio_key": "diac_u"
+  },
+  "ൂ": {
+    "type": "vowel_sign", "base_vowel": "ഊ", "romanization": "uu",
+    "phoneme_description": "Adds the long 'uu' sound to a consonant — like 'oo' in moon, held longer.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൂ", "example_combined_rom": "kuu",
+    "audio_key": "diac_uu"
+  },
+  "ൃ": {
+    "type": "vowel_sign", "base_vowel": "ഋ", "romanization": "ru",
+    "phoneme_description": "Adds the vocalic 'r' sound (like a quick 'ru'). Found mainly in Sanskrit loanwords.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൃ", "example_combined_rom": "kru",
+    "audio_key": "diac_ru"
+  },
+  "െ": {
+    "type": "vowel_sign", "base_vowel": "എ", "romanization": "e",
+    "phoneme_description": "Adds the short 'e' sound to a consonant — like 'e' in bed.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കെ", "example_combined_rom": "ke",
+    "audio_key": "diac_e"
+  },
+  "േ": {
+    "type": "vowel_sign", "base_vowel": "ഏ", "romanization": "ee",
+    "phoneme_description": "Adds the long 'ee' sound to a consonant — like 'a' in make, stretched.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കേ", "example_combined_rom": "kee",
+    "audio_key": "diac_ee"
+  },
+  "ൈ": {
+    "type": "vowel_sign", "base_vowel": "ഐ", "romanization": "ai",
+    "phoneme_description": "Adds the 'ai' diphthong to a consonant — a gliding sound like 'ai' in aisle.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൈ", "example_combined_rom": "kai",
+    "audio_key": "diac_ai"
+  },
+  "ൊ": {
+    "type": "vowel_sign", "base_vowel": "ഒ", "romanization": "o",
+    "phoneme_description": "Adds the short 'o' sound to a consonant — like 'o' in got.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൊ", "example_combined_rom": "ko",
+    "audio_key": "diac_o"
+  },
+  "ോ": {
+    "type": "vowel_sign", "base_vowel": "ഓ", "romanization": "oo",
+    "phoneme_description": "Adds the long 'oo' sound to a consonant — like 'o' in go, stretched.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കോ", "example_combined_rom": "koo",
+    "audio_key": "diac_oo"
+  },
+  "ൌ": {
+    "type": "vowel_sign", "base_vowel": "ഔ", "romanization": "au",
+    "phoneme_description": "Adds the 'au' diphthong to a consonant — a gliding sound like 'ow' in cow.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൌ", "example_combined_rom": "kau",
+    "audio_key": "diac_au"
+  },
+  "ൗ": {
+    "type": "vowel_sign", "base_vowel": "ഔ", "romanization": "au",
+    "phoneme_description": "An alternate form of the 'au' vowel sign. Same sound as ൌ.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കൗ", "example_combined_rom": "kau",
+    "audio_key": "diac_au"
+  },
+  "്": {
+    "type": "virama",
+    "romanization": "",
+    "phoneme_description": "The chandrakkala (virama) — removes the inherent 'a' vowel from a consonant, allowing two consonants to join. It is a joiner, not a sound itself.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "ക്", "example_combined_rom": "k (silent a)",
+    "extra_example_ml": "ക് + ക → ക്ക (kka)",
+    "audio_key": null,
+    "note": "This character is not pronounced itself — it modifies surrounding letters."
+  },
+  "ം": {
+    "type": "anusvara",
+    "romanization": "m",
+    "phoneme_description": "The anusvara (chandrabindu) — adds a nasal resonance after a syllable, like a held 'm' or 'ng'. Often transliterated as 'm'.",
+    "example_base_ml": "ക", "example_base_rom": "ka",
+    "example_combined_ml": "കം", "example_combined_rom": "kam",
+    "audio_key": "diac_m"
+  },
+  "ഃ": {
+    "type": "visarga",
+    "romanization": "h",
+    "phoneme_description": "The visarga — adds a soft 'h' echo sound after a vowel. Mostly appears in Sanskrit loanwords.",
+    "example_base_ml": "ദുഃ", "example_base_rom": "duh",
+    "example_combined_ml": "ദുഃഖം", "example_combined_rom": "dukhkham (sorrow)",
+    "audio_key": "diac_h"
+  }
+}

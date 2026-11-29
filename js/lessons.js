@@ -1,0 +1,112 @@
+// ============================================================
+// lessons.js — Renders lesson content blocks into the DOM
+// ============================================================
+
+import { t } from './i18n.js';
+import * as Data from './data.js';
+
+/**
+ * Given a lesson object from lessons.json, return a <div> element
+ * containing all rendered content blocks.
+ */
+export function renderLesson(lesson) {
+  const wrapper = document.createElement('div');
+  wrapper.className = 'lesson';
+
+  for (const block of lesson.content) {
+    wrapper.appendChild(_renderBlock(block));
+  }
+
+  return wrapper;
+}
+
+// ——— Block renderers ———
+
+function _renderBlock(block) {
+  const el = document.createElement('div');
+  el.className = `lb lb--${block.type}`;
+
+  switch (block.type) {
+    case 'intro':
+      el.innerHTML = `<p class="lb-intro">${block.text}</p>`;
+      break;
+
+    case 'section_heading':
+      el.innerHTML = `<h3 class="lb-heading">${block.text}</h3>`;
+      break;
+
+    case 'letter_grid':
+      el.innerHTML = _letterGrid(block.letters);
+      break;
+
+    case 'word_examples':
+      el.innerHTML = _wordExamples(block.word_ids);
+      break;
+
+    case 'sentence':
+      el.innerHTML = _sentence(block);
+      break;
+
+    default:
+      // Unknown block type — ignore gracefully
+      el.style.display = 'none';
+  }
+
+  return el;
+}
+
+// — Letter grid: big tappable cards —
+function _letterGrid(letters) {
+  const cards = letters.map(char => {
+    const ld = Data.getLetter(char) || {};
+    return `
+      <button class="letter-card" data-letter="${char}"
+              aria-label="${char}, romanised as ${ld.romanization || ''}">
+        <span class="lc-glyph ml-text">${char}</span>
+        <span class="lc-rom">${ld.romanization || ''}</span>
+      </button>`;
+  }).join('');
+  return `<div class="letter-grid">${cards}</div>`;
+}
+
+// — Word example cards —
+function _wordExamples(wordIds) {
+  const cards = wordIds.map(id => {
+    const w = Data.getWordById(id);
+    if (!w) return '';
+    return `
+      <div class="word-card" role="button" tabindex="0"
+           data-word-id="${w.id}"
+           aria-label="${w.ml}, ${w.en}">
+        <span class="wc-ml ml-text">${w.ml}</span>
+        <div class="wc-info">
+          <span class="wc-rom">${w.rom}</span>
+          <span class="wc-en">${w.en}</span>
+        </div>
+        <span class="wc-arrow">›</span>
+      </div>`;
+  }).join('');
+  return `<div class="word-examples">${cards}</div>`;
+}
+
+// — Example sentence with tappable words —
+function _sentence(block) {
+  const mlWords  = block.ml.split(/\s+/);
+  const annotated = mlWords.map(word => {
+    const wordData = Data.getWordByMl(word);
+    if (wordData) {
+      return `<span class="sent-word ml-text interactive"
+                    data-word-id="${wordData.id}"
+                    role="button" tabindex="0"
+                    title="${wordData.en}">${word}</span>`;
+    }
+    return `<span class="sent-word ml-text">${word}</span>`;
+  }).join(' ');
+
+  return `
+    <div class="lb-sentence">
+      <div class="sent-ml">${annotated}</div>
+      <div class="sent-rom">${block.rom}</div>
+      <div class="sent-en">${block.en}</div>
+    </div>`;
+}

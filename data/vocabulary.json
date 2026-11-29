@@ -1,0 +1,11 @@
+[
+  { "id": "w001", "lesson": 1, "ml": "പറ",   "rom": "para",   "en": "para (traditional grain-measuring vessel)", "pos": "noun",      "audio_key": "para"   },
+  { "id": "w002", "lesson": 2, "ml": "പന",   "rom": "pana",   "en": "palmyra palm tree",                        "pos": "noun",      "audio_key": "pana"   },
+  { "id": "w003", "lesson": 3, "ml": "തറ",   "rom": "thara",  "en": "raised platform, floor, foundation",       "pos": "noun",      "audio_key": "thara"  },
+  { "id": "w004", "lesson": 3, "ml": "പത",   "rom": "patha",  "en": "foam, froth, lather",                      "pos": "noun",      "audio_key": "patha"  },
+  { "id": "w005", "lesson": 4, "ml": "തല",   "rom": "thala",  "en": "head",                                     "pos": "noun",      "audio_key": "thala"  },
+  { "id": "w006", "lesson": 4, "ml": "പല",   "rom": "pala",   "en": "many, several, various",                   "pos": "adjective", "audio_key": "pala"   },
+  { "id": "w007", "lesson": 5, "ml": "വല",   "rom": "vala",   "en": "net (fishing net, web)",                   "pos": "noun",      "audio_key": "vala"   },
+  { "id": "w008", "lesson": 5, "ml": "റവ",   "rom": "rava",   "en": "semolina (suji)",                          "pos": "noun",      "audio_key": "rava"   },
+  { "id": "w009", "lesson": 5, "ml": "പറവ",  "rom": "parava", "en": "bird",                                     "pos": "noun",      "audio_key": "parava" }
+]

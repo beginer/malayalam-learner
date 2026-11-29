@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="description" content="Interactive Malayalam learning companion based on a classic 1981 textbook. Tap any word or letter for instant phonetic help." />
+  <meta name="theme-color" content="#5B21B6" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Learn Malayalam</title>
+
+  <!-- Noto Sans Malayalam — best Unicode coverage for the script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════
+     APP SHELL
+═══════════════════════════════════════════ -->
+<div id="app">
+
+  <!-- Header -->
+  <header id="app-header">
+    <div class="header-brand">
+      <span class="brand-icon" aria-hidden="true">📖</span>
+      <span class="brand-name">Learn Malayalam</span>
+    </div>
+    <div class="header-meta">
+      <span id="lesson-counter" class="lesson-counter" aria-live="polite">1 / 5</span>
+    </div>
+  </header>
+
+  <!-- Lesson title bar -->
+  <div id="lesson-titlebar">
+    <h1 id="lesson-title" class="lesson-title">Loading…</h1>
+  </div>
+
+  <!-- Scrollable lesson content -->
+  <main id="lesson-content" class="lesson-content" role="main">
+    <!-- Injected by lessons.js / app.js -->
+  </main>
+
+  <!-- Sticky bottom navigation -->
+  <nav id="bottom-nav" aria-label="Lesson navigation">
+    <button id="btn-prev" class="nav-btn" disabled aria-label="Previous lesson">
+      <span class="nav-arrow" aria-hidden="true">←</span>
+      <span class="nav-label">Previous</span>
+    </button>
+
+    <div id="lesson-dots" class="lesson-dots" role="tablist" aria-label="Lesson selector">
+      <!-- Dots injected by app.js -->
+    </div>
+
+    <button id="btn-next" class="nav-btn" aria-label="Next lesson">
+      <span class="nav-label">Next</span>
+      <span class="nav-arrow" aria-hidden="true">→</span>
+    </button>
+  </nav>
+
+</div><!-- /#app -->
+
+
+<!-- ═══════════════════════════════════════════
+     POPOVER OVERLAY (bottom sheet)
+═══════════════════════════════════════════ -->
+<div id="popover-overlay"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="popover-heading-sr">
+
+  <span id="popover-heading-sr" class="sr-only">Word or letter details</span>
+
+  <div id="popover-panel">
+
+    <!-- Panel chrome: back + close -->
+    <div id="popover-header">
+      <button id="popover-back" class="popover-back" style="display:none" aria-label="Go back">
+        ← Back
+      </button>
+      <!-- Drag handle (visual hint for bottom sheet) -->
+      <div class="drag-handle" aria-hidden="true"></div>
+      <button id="popover-close" class="popover-close" aria-label="Close">
+        <span aria-hidden="true">✕</span>
+      </button>
+    </div>
+
+    <!-- Dynamic content area -->
+    <div id="popover-content">
+      <!-- Injected by popover.js -->
+    </div>
+
+  </div>
+</div><!-- /#popover-overlay -->
+
+
+<!-- ═══════════════════════════════════════════
+     SCRIPTS (ES modules)
+═══════════════════════════════════════════ -->
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>
