@@ -148,6 +148,8 @@ button:focus-visible {
   color: #fff;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-sm);
   padding: var(--sp-sm) var(--sp-md);
   border-bottom: 1px solid rgba(255,255,255,0.1);
 }
@@ -156,6 +158,25 @@ button:focus-visible {
   font-size: 0.95rem;
   font-weight: 500;
   line-height: 1.4;
+  flex: 1;
+  min-width: 0;
+}
+
+.test-toggle {
+  flex-shrink: 0;
+  padding: 5px 12px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: background var(--dur-fast) ease, transform var(--dur-fast) ease;
+}
+.test-toggle:hover { background: rgba(255, 255, 255, 0.26); }
+.test-toggle.is-active {
+  background: var(--clr-accent);
+  border-color: transparent;
 }
 
 
@@ -371,6 +392,39 @@ button:focus-visible {
 }
 .daily-refresh:hover { background: var(--clr-brand); color: #fff; }
 .daily-word-card { margin-bottom: var(--sp-sm); }
+
+/* ——— Test Me & Help me UX ——— */
+.help-me-btn {
+  display: none;
+  padding: 6px 12px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--clr-brand);
+  background: var(--clr-brand-soft);
+  border: 1px solid var(--clr-border);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.help-me-btn:hover { background: var(--clr-brand); color: #fff; }
+.help-me-btn--sm   { padding: 4px 10px; font-size: 0.72rem; margin-top: 2px; }
+.help-me-btn--sent { margin-top: var(--sp-xs); }
+
+.test-mode .letter-card:not(.is-revealed) .lc-rom { display: none; }
+.test-mode .letter-card:not(.is-revealed) .help-me-btn { display: inline-flex; }
+
+.test-mode .word-card:not(.is-revealed) .wc-info { display: none; }
+.test-mode .word-card:not(.is-revealed) { justify-content: space-between; }
+.test-mode .word-card:not(.is-revealed) .help-me-btn {
+  display: inline-flex;
+  margin-left: auto;
+}
+
+.test-mode .lb-sentence:not(.is-revealed) .sent-rom,
+.test-mode .lb-sentence:not(.is-revealed) .sent-en {
+  display: none;
+}
+.test-mode .lb-sentence:not(.is-revealed) .help-me-btn { display: inline-flex; }
 .letter-card:hover, .letter-card:focus-visible {
   border-color: var(--clr-brand);
   box-shadow: 0 6px 20px rgba(91,33,182,.18);

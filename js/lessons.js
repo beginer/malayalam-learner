@@ -51,6 +51,7 @@ export function renderDailyBlock(item) {
       <button type="button" class="card-info-btn card-info-btn--word"
               data-info-raw="${item.word_ml}" data-info-rom="${item.word_rom}"
               aria-label="Break down ${item.word_ml}" title="Break down">ⓘ</button>
+      <button type="button" class="help-me-btn" aria-label="Reveal meaning and pronunciation">💡 Help me</button>
     </div>
     <div class="daily-phrase">${phraseSentence}</div>`;
   return el;
@@ -106,6 +107,7 @@ function _letterGrid(letters) {
                 aria-label="Details for ${char}" title="Details">ⓘ</button>
         <span class="lc-glyph ml-text">${char}</span>
         <span class="lc-rom">${ld.romanization || ''}</span>
+        <button type="button" class="help-me-btn help-me-btn--sm" aria-label="Reveal pronunciation for ${char}">💡 Help me</button>
       </div>`;
   }).join('');
   return `<div class="letter-grid">${cards}</div>`;
@@ -142,6 +144,7 @@ function _wordExamples(wordIds) {
         </div>
         <button type="button" class="card-info-btn card-info-btn--word" data-info-word="${w.id}"
                 aria-label="Details and breakdown for ${w.ml}" title="Details &amp; breakdown">ⓘ</button>
+        <button type="button" class="help-me-btn" aria-label="Reveal meaning and pronunciation for ${w.ml}">💡 Help me</button>
       </div>`;
   }).join('');
   return `<div class="word-examples">${cards}</div>`;
@@ -173,6 +176,7 @@ function _sentence(block) {
       <div class="sent-ml">${annotated}</div>
       <div class="sent-rom">${block.rom}</div>
       <div class="sent-en">${block.en}</div>
+      <button type="button" class="help-me-btn help-me-btn--sent" aria-label="Reveal sentence translation and pronunciation">💡 Help me</button>
       <div class="sent-peek" hidden></div>
     </div>`;
 }

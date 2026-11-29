@@ -46,6 +46,7 @@ async function init() {
   _totalLessons = getAllLessons().length;
 
   _setupNavigation();
+  _setupTestMode();
   _setupEventDelegation();
   _setupDots();
 
@@ -66,6 +67,22 @@ function _setupNavigation() {
   window.addEventListener('hashchange', () => {
     const id = parseInt(window.location.hash.replace('#lesson-', ''), 10);
     if (!isNaN(id) && id !== _currentId) _navigateTo(id);
+  });
+}
+
+function _setupTestMode() {
+  const btn = document.getElementById('btn-test-mode');
+  const content = document.getElementById('lesson-content');
+  if (!btn || !content) return;
+
+  btn.addEventListener('click', () => {
+    const active = content.classList.toggle('test-mode');
+    btn.setAttribute('aria-pressed', String(active));
+    btn.classList.toggle('is-active', active);
+    btn.textContent = active ? '👁 Show All' : '🧠 Test Me';
+    if (!active) {
+      content.querySelectorAll('.is-revealed').forEach(el => el.classList.remove('is-revealed'));
+    }
   });
 }
 
@@ -146,6 +163,14 @@ function _showSentencePeek(sentEl, { ml, rom, en, wordId, rawWord }) {
 }
 
 async function _handleInteraction(target) {
+  // 0. "Help me" reveal button in Test Me mode
+  const helpBtn = target.closest('.help-me-btn');
+  if (helpBtn) {
+    const host = helpBtn.closest('.letter-card, .word-card, .lb-sentence');
+    if (host) host.classList.add('is-revealed');
+    return;
+  }
+
   // 1. Explicit info/details button -> lazy-load popover & open
   const infoLetter = target.closest('[data-info-letter]');
   if (infoLetter) {
