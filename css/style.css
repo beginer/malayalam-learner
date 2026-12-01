@@ -128,6 +128,29 @@ button:focus-visible {
 .brand-icon  { font-size: 1.5rem; }
 .brand-name  { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.01em; }
 
+.header-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-xs);
+}
+
+.retro-toggle {
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  transition: background var(--dur-fast) ease;
+}
+.retro-toggle:hover { background: rgba(255, 255, 255, 0.28); }
+.retro-toggle.is-active {
+  background: #E8B838;
+  color: #1D1A16;
+  border-color: #1D1A16;
+}
+
 .lesson-counter {
   font-size: 0.8rem;
   font-weight: 500;
@@ -425,6 +448,89 @@ button:focus-visible {
   display: none;
 }
 .test-mode .lb-sentence:not(.is-revealed) .help-me-btn { display: inline-flex; }
+
+/* ——— 23. 1981 Textbook Retro Mode ——————————————————————————— */
+body.retro-mode {
+  --clr-brand:       #1B5E82;   /* 1981 cover teal-blue */
+  --clr-brand-dark:  #E4B43C;   /* 1981 cover ochre-yellow */
+  --clr-brand-light: #C93B2B;   /* textbook vermilion red */
+  --clr-brand-soft:  #EFE0BA;   /* warm aged highlight */
+  --clr-accent:      #C93B2B;   /* vermilion red for key letters/diacritics */
+  --clr-surface:     #FAF1D8;   /* aged cream paper */
+  --clr-bg:          #EFE2BE;   /* vintage newsprint */
+  --clr-text:        #1D1A16;   /* letterpress ink black */
+  --clr-text-2:      #5C5243;   /* muted sepia ink */
+  --clr-border:      #2C261F;   /* ruled box border */
+  --clr-word-dot:    #C93B2B;
+  --r-sm:   2px;
+  --r-md:   4px;
+  --r-lg:   6px;
+  background-image:
+    radial-gradient(rgba(92, 82, 67, 0.06) 1px, transparent 0),
+    linear-gradient(180deg, #F3E7C6 0%, #EAD9B0 100%);
+  background-size: 18px 18px, 100% 100%;
+}
+
+body.retro-mode #app-header {
+  border-bottom: 4px solid #C93B2B;
+  box-shadow: none;
+}
+
+body.retro-mode #lesson-titlebar {
+  color: #1D1A16;
+  border-bottom: 2px solid #1D1A16;
+}
+
+body.retro-mode .lesson-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+}
+
+body.retro-mode .test-toggle {
+  background: #FAF1D8;
+  color: #1D1A16;
+  border: 1.5px solid #1D1A16;
+}
+body.retro-mode .test-toggle.is-active {
+  background: #C93B2B;
+  color: #FAF1D8;
+}
+
+body.retro-mode .letter-card,
+body.retro-mode .word-card,
+body.retro-mode .lb-sentence {
+  border: 2px solid #1D1A16;
+  box-shadow: 2px 2px 0 #1D1A16;
+}
+
+body.retro-mode .lc-glyph {
+  color: #C93B2B;  /* matches red-printed target letters in the 1981 PDF */
+}
+
+body.retro-mode .wc-ml {
+  color: #1D1A16;
+}
+
+body.retro-mode .lb-heading {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #1D1A16;
+  letter-spacing: 0.1em;
+}
+
+body.retro-mode #bottom-nav {
+  border-top: 2px solid #1D1A16;
+  box-shadow: none;
+}
+
+body.retro-mode .nav-btn {
+  border: 1.5px solid #1D1A16;
+  box-shadow: 2px 2px 0 #1D1A16;
+}
+
+body.retro-mode #popover-panel {
+  border-top: 3px solid #1D1A16;
+  border-radius: 12px 12px 0 0;
+}
 .letter-card:hover, .letter-card:focus-visible {
   border-color: var(--clr-brand);
   box-shadow: 0 6px 20px rgba(91,33,182,.18);

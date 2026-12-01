@@ -47,6 +47,7 @@ async function init() {
 
   _setupNavigation();
   _setupTestMode();
+  _setupRetroMode();
   _setupEventDelegation();
   _setupDots();
 
@@ -83,6 +84,26 @@ function _setupTestMode() {
     if (!active) {
       content.querySelectorAll('.is-revealed').forEach(el => el.classList.remove('is-revealed'));
     }
+  });
+}
+
+function _setupRetroMode() {
+  const btn = document.getElementById('btn-retro-mode');
+  if (!btn) return;
+
+  const apply = (on) => {
+    document.body.classList.toggle('retro-mode', on);
+    btn.setAttribute('aria-pressed', String(on));
+    btn.classList.toggle('is-active', on);
+    btn.textContent = on ? '✨ Modern' : '📜 Retro';
+  };
+
+  apply(localStorage.getItem('ml_retro_mode') === '1');
+
+  btn.addEventListener('click', () => {
+    const next = !document.body.classList.contains('retro-mode');
+    localStorage.setItem('ml_retro_mode', next ? '1' : '0');
+    apply(next);
   });
 }
 
